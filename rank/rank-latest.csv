@@ -613,6 +613,7 @@ turn://212.134.92.187:3478,212.134.92.187,0.986458,200,无,2,0.22,5,纯净,否,�
 turn://162.43.30.148:3478,162.43.30.148,1.000142,200,无,2,0.22,7,纯净,是,是,JP,Chiyoda City,XSERVER Inc.,AS131965 XServer Cloud Inc.,否,是,正常
 turn://193.32.148.230:3478,193.32.148.230,0.885044,200,无,2,0.22,59,中性,否,否,JP,Tokyo,xTom Japan Corporation,AS3258 xTom Japan Corporation,否,是,正常
 turn://84.167.251.179:3478,84.167.251.179,1.415548,200,无,2,0.22,5,纯净,是,是,DE,Bamberg,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://91.26.179.184:3478,91.26.179.188,1.430989,200,无,2,0.22,1,纯净,是,是,DE,Moers,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://160.16.133.174:3478,160.16.133.174,0.938146,200,无,2,0.21,43,中性,否,是,JP,Tokyo,SAKURA Internet Inc.,AS9370 SAKURA Internet Inc.,否,是,正常
 turn://77.66.178.49:3479,45.85.105.29,1.031931,200,无,1,0.21,93,风险,否,否,LV,Riga,Private Networks Labs LLC,AS399498 Private Networks Labs LLC,是,否,正常
 turn://217.113.25.5:3478,217.113.25.5,0.967081,200,无,1,0.21,10,纯净,是,是,AM,Yerevan,I-net LLC,AS198265 I-NET LLC,否,是,正常
@@ -999,6 +1000,7 @@ turn://47.237.172.9:3478,47.237.172.9,2.491112,200,无,2,0.14,35,中性,否,否,
 turn://80.71.219.42:3478,80.71.219.42,8.000183,200,无,1,0.14,8,纯净,是,是,RU,Moscow,PJSC Rostelecom,AS12389 PJSC Rostelecom,否,否,正常
 turn://77.223.99.235:3478,77.223.99.235,1.212168,200,无,2,0.14,59,中性,否,是,RU,Moscow,Selectel,AS50340 JSC Selectel,否,是,正常
 turn://103.125.217.26:3478,103.125.217.26,1.519650,200,无,2,0.14,52,中性,否,否,SG,Singapore,Marketingboys B.V,"AS36007 Kamatera, Inc.",否,是,正常
+turn://test:test@84.153.82.47:5349,84.153.82.47,0.992445,200,无,2,0.14,5,纯净,是,是,DE,Löbau,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://34.101.148.199:3478,34.101.148.199,2.631716,200,无,2,0.13,34,中性,否,否,ID,Jakarta,Google LLC,AS396982 Google LLC,否,是,正常
 turn://admin:admin@211.22.65.8:3478,211.22.65.8,2.246878,200,无,2,0.13,6,纯净,是,是,TW,New Taipei City,"Chunghwa Telecom Co., Ltd.",AS3462 Data Communication Business Group,否,否,正常
 turn://203.150.118.52:3478,203.150.118.52,2.799789,200,无,2,0.13,25,纯净,否,是,TH,Bangkok,Internet Thailand Company Ltd,AS135381 SiS Distribution (Thailand) Public Company Limited ,否,否,正常
