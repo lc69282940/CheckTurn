@@ -225,6 +225,7 @@ turn://184.34.31.136:3478,184.34.31.136,0.517145,200,无,2,0.41,42,中性,否,�
 turn://209.97.136.105:3478,209.97.136.105,0.514159,200,无,2,0.40,38,中性,否,否,GB,Slough,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",否,是,正常
 turn://57.128.177.212:3478,57.128.177.212,0.515911,200,无,2,0.40,62,风险,否,是,GB,Erith,OVH SAS,AS16276 OVH SAS,否,是,正常
 turn://15.156.12.44:3478,15.156.12.44,0.481222,200,无,2,0.40,36,中性,否,否,CA,Montreal,"Amazon.com, Inc.","AS16509 Amazon.com, Inc.",否,是,正常
+turn://90.255.233.13:3478,90.255.233.13,0.991664,200,无,2,0.40,4,纯净,是,是,GB,Hemel Hempstead,Vodafone Limited,AS5378 Vodafone Limited,否,否,正常
 turn://76.255.198.147:3478,76.255.198.147,0.284031,200,无,2,0.39,1,纯净,是,是,US,Red Oak,"AT&T Enterprises, LLC","AS7018 AT&T Enterprises, LLC",否,否,正常
 turn://82.64.172.20:3478,136.176.226.127,1.198696,200,无,1,0.39,24,纯净,否,是,NL,Utrecht,Beleggingsmaatschap V5,,否,否,正常
 turn://213.227.128.40:3478,213.227.128.40,0.563396,200,无,2,0.39,36,中性,否,是,NL,Amsterdam,Leaseweb NL,AS60781 LeaseWeb Netherlands B.V.,否,是,正常
@@ -253,6 +254,7 @@ turn://57.129.81.3:3478,57.129.81.3,0.590435,200,无,2,0.36,80,风险,否,否,DE
 turn://92.205.107.36:3478,92.205.107.36,0.642987,200,无,2,0.36,49,中性,否,否,FR,Strasbourg,Host Europe GmbH,AS21499 Host Europe GmbH,否,是,正常
 turn://217.28.19.25:3478,217.28.19.25,0.599082,200,无,2,0.36,23,纯净,否,是,GB,Manchester,NWIP Ltd,AS25582 NWIP Ltd,否,否,正常
 turn://131.148.201.37:5349,131.148.201.37,0.654535,200,无,2,0.36,1,纯净,是,是,US,Bessemer,Charter Communications LLC,"AS33363 Charter Communications, Inc",否,否,正常
+turn://87.192.98.10:3478,87.192.98.10,0.668503,200,无,2,0.36,3,纯净,是,是,GB,Manchester,YouFibre Limited,AS212655 YouFibre Limited,否,否,正常
 turn://78.196.216.168:3478,78.196.216.168,0.587679,200,无,2,0.35,2,纯净,是,是,FR,Lyon,ProXad network / Free,AS12322 Free SAS,否,否,正常
 turn://169.58.196.114:3478,169.58.196.114,0.606729,200,无,2,0.35,43,中性,否,否,FR,Lauterbourg,Contabo GmbH,AS51167 Contabo GmbH,否,是,正常
 turn://46.224.55.165:3478,46.224.55.165,0.616829,200,无,2,0.35,19,纯净,否,是,DE,Nuremberg,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
@@ -303,6 +305,9 @@ turn://90.112.252.93:3478,90.112.252.93,0.607823,200,无,2,0.32,2,纯净,是,是
 turn://141.147.184.236:3478,141.147.184.236,0.696495,200,无,2,0.32,61,风险,否,否,JP,Tokyo,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
 turn://49.212.183.128:3478,49.212.183.128,0.652309,200,无,2,0.32,30,中性,否,是,JP,Osaka,SAKURA Internet Inc.,AS9371 SAKURA Internet Inc.,否,否,正常
 turn://188.166.151.203:3478,188.166.151.203,1.118612,200,无,2,0.32,38,中性,否,否,GB,Slough,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",否,是,正常
+turn://90.155.71.37:3478,90.155.71.37,1.040007,200,无,2,0.32,2,纯净,是,是,GB,Haslemere,Andrews & Arnold Ltd,AS20712 Andrews & Arnold Ltd,否,否,正常
+turn://62.204.160.86:3478,62.204.160.86,1.095356,200,无,2,0.32,32,中性,否,是,DE,Augsburg,LEW TelNet GmbH,AS12886 LEW TelNet GmbH,否,否,正常
+turn://79.222.225.149:3478,79.222.225.149,1.124047,200,无,1,0.32,7,纯净,是,是,DE,Stuttgart,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://80.152.165.65:3478,80.152.165.65,1.194329,200,无,2,0.31,2,纯净,是,是,DE,Neuss,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://155.117.18.200:3478,155.117.18.200,1.700945,200,无,2,0.31,51,中性,否,是,US,Los Angeles,"FiberState, LLC","AS26042 FiberState, LLC",否,否,正常
 turn://176.145.209.191:3478,176.145.209.191,0.624520,200,无,2,0.31,2,纯净,是,是,FR,Palaiseau,BOUYGUES Telecom,AS5410 Bouygues Telecom SA,否,否,正常
@@ -316,6 +321,9 @@ turn://110.5.44.110:3478,110.5.44.110,0.637052,200,无,1,0.31,9,纯净,是,是,J
 turn://78.43.118.199:3478,78.43.118.199,0.859771,200,无,2,0.31,10,纯净,是,是,DE,Pforzheim,Vodafone,AS3209 Vodafone GmbH,否,否,正常
 turn://213.32.71.101:3478,213.32.71.101,0.723816,200,无,2,0.31,40,中性,否,是,FR,Gravelines,OVH SAS,AS16276 OVH SAS,否,是,正常
 turn://145.63.140.215:3478,145.63.140.215,0.706887,200,无,2,0.31,11,纯净,否,是,NL,Oude Meer,Podaon SIA,AS211381 Podaon SIA,否,否,正常
+turn://87.171.239.109:3478,87.171.239.109,1.137709,200,无,2,0.31,1,纯净,是,是,DE,Herford,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://88.72.191.166:3478,88.72.191.166,1.186450,200,无,2,0.31,3,纯净,是,是,DE,Nuremberg,ARCOR-IP,AS3209 Vodafone GmbH,否,否,正常
+turn://84.189.236.199:3478,84.189.236.199,1.146253,200,无,2,0.31,10,纯净,是,是,DE,Osterholz-Scharmbeck,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://194.36.144.160:3478,194.36.144.160,0.603220,200,无,2,0.30,51,中性,否,否,DE,Nuremberg,netcup GmbH,AS197540 netcup GmbH,否,是,正常
 turn://134.3.221.25:3478,134.3.221.25,0.677508,200,无,2,0.30,7,纯净,是,是,DE,Loerrach,Vodafone,AS3209 Vodafone GmbH,否,否,正常
 turn://5.45.111.153:3478,5.45.111.153,0.675462,200,无,2,0.30,49,中性,否,是,DE,Nuremberg,netcup GmbH,AS197540 netcup GmbH,否,是,正常
@@ -331,6 +339,10 @@ turn://77.90.2.225:3478,77.90.2.225,0.736778,200,无,2,0.30,37,中性,否,是,DE
 turn://185.4.72.143:3478,185.4.72.143,0.691321,200,无,2,0.30,37,中性,否,是,EE,Jõhvi,PAGM network,AS198068 CLOUD.DOG OU,否,是,正常
 turn://152.37.196.57:3478,152.37.196.57,0.708488,200,无,2,0.30,8,纯净,是,是,US,Meridian,"CABLE ONE, INC.","AS11492 CABLE ONE, INC.",否,否,正常
 turn://169.40.1.215:3478,169.40.1.215,0.725678,200,无,2,0.30,58,中性,否,否,LV,Riga,SIA VEESP,AS42532 SIA VEESP,否,否,正常
+turn://93.201.114.9:3478,93.201.114.9,1.155074,200,无,2,0.30,4,纯净,是,是,DE,Ingolstadt,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://84.151.77.222:3478,84.151.77.222,1.089348,200,无,2,0.30,5,纯净,是,是,DE,Karlsruhe,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://91.14.115.124:3478,91.14.115.124,1.132224,200,无,2,0.30,6,纯净,是,是,DE,Hamburg,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://91.42.38.212:3478,91.42.38.212,1.178579,200,无,2,0.30,6,纯净,是,是,DE,Augsburg,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://208.82.73.233:3478,208.82.73.233,0.757339,200,无,2,0.29,6,纯净,否,是,DE,Düsseldorf,myLoc managed IT AG,AS205411 WIIT AG,否,否,正常
 turn://45.187.96.28:3478,45.187.96.28,0.753546,200,无,2,0.29,0,纯净,是,是,BR,São Paulo,Fibranetbr Tecnologia Ltda,AS269462 FIBRANETBR TECNOLOGIA LTDA,否,否,正常
 turn://195.222.16.82:3478,195.222.16.82,1.125905,200,无,2,0.29,9,纯净,否,否,EE,Tallinn,SKINNYMOB-HOUSING4,AS3327 CITIC Telecom CPC Netherlands B.V.,否,否,正常
@@ -344,6 +356,9 @@ turn://195.80.16.8:3478,195.80.16.8,0.675107,200,无,2,0.29,6,纯净,否,是,GB,
 turn://179.237.93.209:3478,179.237.94.47,0.923830,200,无,2,0.29,37,中性,否,是,CH,Geneva,Infomaniak Network SA,AS29222 Infomaniak,否,是,正常
 turn://124.219.175.139:3478,124.219.175.139,0.715033,200,无,2,0.29,4,纯净,是,是,JP,Tokyo,Sony Network Communications Inc.,AS2527 Sony Network Communications Inc.,否,否,正常
 turn://176.137.129.241:3478,176.137.129.241,0.699301,200,无,2,0.29,7,纯净,是,是,FR,Lyon,BOUYGUES Telecom,AS5410 Bouygues Telecom SA,否,否,正常
+turn://87.162.37.45:3478,87.162.37.45,1.211304,200,无,2,0.29,9,纯净,是,是,DE,Hamm,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://146.52.90.20:3478,146.52.90.20,1.198542,200,无,2,0.29,1,纯净,是,是,DE,Landkreis Sankt Wendel,Vodafone Kabel Deutschland,AS3209 Vodafone GmbH,否,否,正常
+turn://188.111.122.196:3478,188.111.122.196,1.228477,200,无,2,0.29,7,纯净,是,是,DE,Seligenstadt,Vodafone GmbH,AS3209 Vodafone GmbH,否,否,正常
 turn://177.91.118.75:3478,177.91.118.75,0.767724,200,无,2,0.28,7,纯净,是,是,BR,Itabira,Wave UP Telecom Brasil Ltda - ME,AS263440 WAVE UP TELECOM BRASIL LTDA - ME,否,否,正常
 turn://80.153.59.185:3478,80.153.59.185,0.728275,200,无,2,0.28,4,纯净,是,是,DE,Leipzig,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://212.41.7.181:3478,212.41.7.181,0.757405,200,无,2,0.28,40,中性,否,是,RU,Moscow,JSC Selectel,AS49505 JSC Selectel,否,是,正常
@@ -368,6 +383,7 @@ turn://185.47.205.27:3478,185.47.205.27,0.913575,200,无,2,0.28,33,中性,否,�
 turn://85.214.120.233:3478,85.214.120.233,0.763044,200,无,2,0.28,42,中性,否,是,DE,Berlin,Strato AG,AS6724 Strato GmbH,否,是,正常
 turn://173.212.213.194:3478,173.212.213.194,0.823145,200,无,2,0.28,37,中性,否,否,FR,Lauterbourg,Contabo GmbH,AS51167 Contabo GmbH,否,是,正常
 turn://45.83.223.233:3478,45.83.222.99,0.703026,200,无,2,0.28,18,纯净,否,是,SE,Malmö,31173 Services AB,AS39351 31173 Services AB,是,否,正常
+turn://84.168.62.13:3478,84.168.62.13,1.245500,200,无,2,0.28,2,纯净,是,是,DE,Neuhaus am Rennweg,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://185.183.184.15:3478,185.183.184.15,0.766828,200,无,2,0.27,2,纯净,是,是,GR,Thessaloniki,Metadosis SA,AS206529 Metadosis SA,否,否,正常
 turn://138.204.96.6:3478,138.204.96.6,0.743248,200,无,2,0.27,16,纯净,否,是,BR,Bom Jardim,Infotech de Bom Jardim C. de material de inf. Ltda,AS263884 Infotech de Bom Jardim C. de material de inf. Ltda,否,否,正常
 turn://218.155.167.36:3478,218.155.167.36,1.177772,200,无,2,0.27,3,纯净,是,是,KR,Uiwang,Korea Telecom,AS4766 Korea Telecom,否,否,正常
@@ -417,6 +433,7 @@ turn://85.119.82.185:3478,85.119.82.185,1.338702,200,无,2,0.26,35,中性,否,�
 turn://99.82.211.30:3478,99.82.211.30,0.581254,200,无,2,0.26,5,纯净,是,是,US,Corbin,"AT&T Enterprises, LLC","AS7018 AT&T Enterprises, LLC",否,否,正常
 turn://168.119.225.165:3478,168.119.225.165,0.805963,200,无,2,0.26,40,中性,否,是,DE,Nuremberg,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://79.133.56.224:3478,79.133.56.224,0.752711,200,无,2,0.26,50,中性,否,是,DE,Frankfurt am Main,"Ultahost, Inc.","AS214036 Ultahost, Inc.",否,是,正常
+turn://87.140.116.57:3479,87.140.116.57,1.283969,200,无,2,0.26,4,纯净,是,是,DE,Munich,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://45.168.55.66:3478,45.168.55.66,0.830840,200,无,2,0.25,7,纯净,是,是,BR,Viçosa,Alexandre Giovaneli - ME,AS268029 ALEXANDRE GIOVANELI - ME,否,否,正常
 turn://185.104.251.145:3478,185.104.251.145,0.846628,200,无,2,0.25,30,中性,否,否,RU,Moscow,First Server Limited,AS205090 FIRST SERVER LIMITED,否,是,正常
 turn://94.159.16.24:3478,94.159.16.24,1.487289,200,无,2,0.25,35,中性,否,是,RU,Moscow,"""NetCom-R"" LLC","AS49531 ""NetCom-R"" LLC",否,否,正常
@@ -487,6 +504,8 @@ turn://2.28.203.161:3478,2.28.203.161,0.872553,200,无,2,0.24,35,中性,否,是,
 turn://5.196.95.53:3478,5.196.95.53,0.909114,200,无,2,0.24,84,风险,否,是,FR,Roubaix,OVH SAS,AS16276 OVH SAS,是,是,正常
 turn://79.143.189.154:3478,79.143.189.154,0.994067,200,无,2,0.24,91,风险,否,否,FR,Lauterbourg,Contabo GmbH,AS51167 Contabo GmbH,否,是,正常
 turn://185.177.59.22:3478,185.177.59.22,0.871579,200,无,2,0.24,75,风险,否,是,BG,Sofia,Belcloud LTD,AS44901 Belcloud LTD,否,是,正常
+turn://217.231.72.120:3478,217.231.72.120,1.249601,200,无,2,0.24,3,纯净,是,是,DE,Güntersleben,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://84.18.238.54:3478,84.18.238.54,1.221364,200,无,2,0.24,5,纯净,是,是,GB,Thirsk,Full Fibre Limited,AS42611 Full Fibre Limited,否,否,正常
 turn://45.239.138.69:3478,45.239.138.69,0.868496,200,无,1,0.23,5,纯净,是,是,BR,Goiânia,Alanhouse NET Telecom Ltda - ME,AS268362 ALANHOUSE NET TELECOM LTDA - ME,否,否,正常
 turn://45.167.216.238:3478,45.167.216.238,0.929536,200,无,1,0.23,8,纯净,是,是,BR,Feira de Santana,BEL INFONET SERVICOS DE COMUNICACAO E MULTIMIDIA E,AS268009 BEL INFONET SERVICOS DE COMUNICACAO E MULTIMIDIA E,否,否,正常
 turn://78.43.103.20:3478,78.43.103.20,0.749500,200,无,2,0.23,3,纯净,是,是,DE,Leimen,Vodafone,AS3209 Vodafone GmbH,否,否,正常
@@ -530,6 +549,12 @@ turn://87.98.159.3:3478,87.98.159.3,0.911435,200,无,2,0.23,41,中性,否,是,FR
 turn://83.164.41.249:3478,83.164.41.249,0.918806,200,无,2,0.23,6,纯净,否,是,AT,Traun,lagis Internet Serviceprovider GmbH,AS12605 LIWEST Kabelmedien GmbH,否,否,正常
 turn://95.88.109.88:3478,95.88.109.88,1.840550,200,无,2,0.23,9,纯净,是,是,DE,Ludwigshafen am Rhein,Vodafone Kabel Deutschland,AS3209 Vodafone GmbH,否,否,正常
 turn://47.91.1.19:3478,47.91.1.19,0.845266,200,无,2,0.23,93,风险,否,否,JP,Tokyo,Alibaba.com LLC,"AS45102 Alibaba (US) Technology Co., Ltd.",是,是,正常
+turn://91.6.14.238:5349,91.6.14.238,0.885162,200,无,2,0.23,8,纯净,是,是,DE,Caaschwitz,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://89.241.131.117:3478,89.241.131.117,1.377411,200,无,2,0.23,8,纯净,是,是,GB,East Ham,TalkTalk,AS13285 TalkTalk Communications Limited,否,否,正常
+turn://87.79.70.163:3478,87.79.70.163,1.384518,200,无,2,0.23,4,纯净,是,是,DE,Cologne,NetCologne Gesellschaft fur Telekommunikation mbH,AS8422 NetCologne Gesellschaft fur Telekommunikation mbH,否,否,正常
+turn://81.98.178.183:3478,81.98.178.183,1.356201,200,无,2,0.23,5,纯净,是,是,GB,Slough,Virgin Media Limited,AS5089 Virgin Media Limited,否,否,正常
+turn://80.152.153.30:5349,80.152.153.30,1.005306,200,无,2,0.23,4,纯净,是,是,DE,Neuss,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://134.3.234.6:3478,134.3.234.6,1.461873,200,无,2,0.23,1,纯净,是,是,DE,Hamm,Vodafone,AS3209 Vodafone GmbH,否,否,正常
 turn://89.252.178.98:3478,89.252.178.98,1.035985,200,无,2,0.22,25,纯净,否,是,TR,Zeytinburnu,GNET Internet Telekomunikasyon A.S.,AS42846 GNET Internet Telekomunikasyon A.S.,否,是,正常
 turn://116.202.163.249:3478,116.202.163.249,0.957212,200,无,2,0.22,38,中性,否,是,DE,Falkenstein,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://87.106.215.118:3478,87.106.215.118,0.948660,200,无,2,0.22,5,纯净,是,否,FR,Paris,IONOS SE,AS8560 IONOS SE,否,是,正常
@@ -587,6 +612,7 @@ turn://138.124.36.194:3478,138.124.36.194,0.935187,200,无,2,0.22,68,风险,否,
 turn://212.134.92.187:3478,212.134.92.187,0.986458,200,无,2,0.22,5,纯净,否,否,BR,Rio de Janeiro,IT TECNOLOGIA EM TI LTDA,AS274365 IT TECNOLOGIA EM TI LTDA,否,否,正常
 turn://162.43.30.148:3478,162.43.30.148,1.000142,200,无,2,0.22,7,纯净,是,是,JP,Chiyoda City,XSERVER Inc.,AS131965 XServer Cloud Inc.,否,是,正常
 turn://193.32.148.230:3478,193.32.148.230,0.885044,200,无,2,0.22,59,中性,否,否,JP,Tokyo,xTom Japan Corporation,AS3258 xTom Japan Corporation,否,是,正常
+turn://84.167.251.179:3478,84.167.251.179,1.415548,200,无,2,0.22,5,纯净,是,是,DE,Bamberg,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://160.16.133.174:3478,160.16.133.174,0.938146,200,无,2,0.21,43,中性,否,是,JP,Tokyo,SAKURA Internet Inc.,AS9370 SAKURA Internet Inc.,否,是,正常
 turn://77.66.178.49:3479,45.85.105.29,1.031931,200,无,1,0.21,93,风险,否,否,LV,Riga,Private Networks Labs LLC,AS399498 Private Networks Labs LLC,是,否,正常
 turn://217.113.25.5:3478,217.113.25.5,0.967081,200,无,1,0.21,10,纯净,是,是,AM,Yerevan,I-net LLC,AS198265 I-NET LLC,否,是,正常
@@ -658,6 +684,9 @@ turn://164.52.72.4:3478,164.52.72.4,1.011769,200,无,2,0.21,8,纯净,否,否,SG,
 turn://210.180.17.154:3478,210.180.17.154,1.074264,200,无,2,0.21,23,纯净,是,是,KR,Yongsan-dong,LG DACOM Corporation,AS3786 LG DACOM Corporation,否,否,正常
 turn://178.209.194.58:3478,178.209.194.58,0.973140,200,无,2,0.21,35,中性,否,是,RU,Moscow,"StackNet Service, LLC","AS16083 StackNet Service, LLC",否,否,正常
 turn://202.218.50.45:3478,202.218.50.45,0.876977,200,无,2,0.21,28,中性,否,是,JP,Minato,WADAX,AS4694 IDC Frontier Inc.,否,是,正常
+turn://84.154.246.88:3478,84.154.246.88,1.399260,200,无,2,0.21,3,纯净,是,是,DE,Meiningen,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://95.89.215.142:3478,95.89.215.142,1.494814,200,无,2,0.21,7,纯净,是,是,DE,Ismaning,Vodafone Kabel Deutschland,AS3209 Vodafone GmbH,否,否,正常
+turn://81.108.42.126:3478,81.108.42.126,1.415619,200,无,2,0.21,6,纯净,是,是,GB,Wallsend,Virgin Media,AS5089 Virgin Media Limited,否,否,正常
 turn://20.27.229.208:3478,20.27.229.208,0.982115,200,无,2,0.20,28,中性,否,否,JP,Osaka,Microsoft Corporation,AS8075 Microsoft Corporation,否,是,正常
 turn://45.177.189.6:3478,45.177.189.6,1.051228,200,无,1,0.20,10,纯净,否,是,BR,Maceió,Centrais Voip Ltda ME,AS272792 CENTRAIS VOIP LTDA ME,否,否,正常
 turn://202.228.192.180:3478,202.228.192.180,1.763159,200,无,2,0.20,15,纯净,否,是,JP,Chiyoda City,IDC Frontier Inc.,AS4694 IDC Frontier Inc.,否,否,正常
@@ -712,6 +741,10 @@ turn://195.2.92.243:3478,195.2.92.243,0.919013,200,无,2,0.20,87,风险,否,否,
 turn://85.10.201.49:3478,85.10.201.49,0.980340,200,无,2,0.20,44,中性,否,是,DE,Nuremberg,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://89.28.236.165:3478,89.28.236.165,1.036082,200,无,2,0.20,26,中性,否,否,DK,Nørre Åby,Webdock.io ApS,AS44803 Webdock.io ApS,否,否,正常
 turn://test:test@203.74.127.176:3478,203.74.127.180,2.036297,200,无,2,0.20,11,纯净,是,是,TW,Taipei,"Chunghwa Telecom Co., Ltd.",AS3462 Data Communication Business Group,否,否,正常
+turn://79.246.115.49:3478,79.246.115.49,1.480457,200,无,2,0.20,9,纯净,是,是,DE,Leipzig,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://87.140.14.160:3478,87.140.14.160,7.804102,200,无,2,0.20,4,纯净,是,是,DE,Hamburg,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://87.140.116.57:3478,87.140.116.57,1.085289,200,无,2,0.20,4,纯净,是,是,DE,Munich,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://84.147.251.50:3479,90.187.145.5,0.952297,200,无,2,0.20,5,纯净,是,是,DE,Frankfurt am Main,Vodafone Deutschland GmbH,AS3209 Vodafone GmbH,否,否,正常
 turn://185.98.7.185:3478,185.98.7.185,1.111032,200,无,1,0.19,42,中性,否,是,KZ,Astana,"LLP ""Kompaniya Hoster.KZ""",AS207333 Hoster.KZ - Astana,否,是,正常
 turn://49.247.41.141:3478,49.247.41.141,1.332625,200,无,2,0.19,19,纯净,否,是,KR,Gwangmyeong,SMILESERV,AS38700 SMILESERV,否,是,正常
 turn://3.35.30.158:3478,3.35.30.158,1.102874,200,无,2,0.19,35,中性,否,否,KR,Incheon,"Amazon.com, Inc.","AS16509 Amazon.com, Inc.",否,是,正常
@@ -761,6 +794,8 @@ turn://154.26.156.205:3478,154.26.156.205,1.985017,200,无,2,0.19,80,风险,否,
 turn://test:test123@90.154.28.100:5349,90.154.28.100,1.054769,200,无,2,0.19,3,纯净,是,是,RU,Moscow,PJSC Rostelecom,AS12389 PJSC Rostelecom,否,否,正常
 turn://217.67.121.120:3478,217.67.121.120,1.072904,200,无,2,0.19,65,风险,否,是,RU,Moscow,"Telecommunications center UMOS, LLC","AS5429 Telecommunications center UMOS, LLC",否,否,正常
 turn://160.251.202.223:3478,160.251.202.223,1.265288,200,无,2,0.19,11,纯净,是,是,JP,Chiyoda City,"GMO Internet, Inc","AS58791 GMO Internet, Inc.",否,否,正常
+turn://31.17.121.25:3478,31.17.121.25,1.668755,200,无,2,0.19,6,纯净,是,是,DE,Lauf an der Pegnitz,Vodafone Kabel Deutschland,AS3209 Vodafone GmbH,否,否,正常
+turn://87.121.194.137:3478,87.121.194.137,1.591201,200,无,2,0.19,8,纯净,是,是,DE,Plauen,MAYAK,AS21413 Envia Tel GmbH,否,否,正常
 turn://59.29.132.48:3478,59.29.132.48,1.504808,200,无,2,0.18,1,纯净,是,是,KR,Gangdong-gu,Korea Telecom,AS4766 Korea Telecom,否,否,正常
 turn://83.220.175.122:3478,83.220.175.122,0.860622,200,无,2,0.18,45,中性,否,是,RU,Moscow,TheFirst,AS29182 JSC IOT,是,否,正常
 turn://115.90.43.77:3479,115.90.43.77,1.213088,200,无,1,0.18,8,纯净,是,是,KR,Anyang-si,LG DACOM Corporation,AS3786 LG DACOM Corporation,否,否,正常
@@ -855,6 +890,7 @@ turn://103.7.200.31:3478,103.7.200.31,1.194035,200,无,2,0.17,4,纯净,是,是,S
 turn://187.86.200.122:3478,187.86.200.122,1.291950,200,无,1,0.17,9,纯净,是,是,BR,Fortaleza,Navegamais Telecom Ltda,AS263146 NAVEGAMAIS TELECOM LTDA,否,否,正常
 turn://18.102.21.158:3478,18.102.21.158,0.750571,200,无,2,0.17,33,中性,否,否,IT,Milan,Amazon Technologies Inc.,"AS16509 Amazon.com, Inc.",否,是,正常
 turn://43.160.237.250:3478,43.160.237.250,1.210763,200,无,2,0.17,33,中性,否,是,SG,Singapore,Shenzhen Tencent Computer Systems Company Limited,"AS132203 Tencent Building, Kejizhongyi Avenue",否,是,正常
+turn://87.162.37.45:3479,87.162.37.45,1.216692,200,无,2,0.17,9,纯净,是,是,DE,Hamm,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://196.40.101.186:3478,196.40.101.186,1.265725,200,无,1,0.16,27,中性,否,是,ZA,Cape Town,Xneelo (Pty) Ltd,AS37153 Xneelo (Pty) Ltd,否,是,正常
 turn://test:test@220.134.81.122:3478,220.134.81.122,1.588782,200,无,2,0.16,8,纯净,是,是,TW,Shetou,"Chunghwa Telecom Co., Ltd.",AS3462 Data Communication Business Group,否,否,正常
 turn://test:test@122.117.135.61:3478,122.117.135.61,1.660189,200,无,2,0.16,0,纯净,是,是,TW,Kaohsiung,"Chunghwa Telecom Co., Ltd.",AS3462 Data Communication Business Group,否,否,正常
@@ -981,6 +1017,8 @@ turn://90.156.162.162:3478,90.156.162.162,1.831051,200,无,1,0.13,16,纯净,是,
 turn://31.163.202.186:3478,31.163.202.186,1.630425,200,无,1,0.13,84,风险,是,是,RU,Perm,OJSC Rostelecom,AS12389 PJSC Rostelecom,是,否,正常
 turn://103.82.27.235:3478,103.82.27.235,1.550182,200,无,2,0.13,58,中性,否,是,VN,Hanoi,Phong Thuy media joint stock company,AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP,否,否,正常
 turn://111.223.247.247:3478,111.223.247.247,1.573622,200,无,1,0.13,23,纯净,否,是,KR,Cheongju-si,SINGTAT,AS64050 BGP Network Limited,否,否,正常
+turn://87.132.188.106:3478,87.132.188.106,1.734370,200,无,1,0.13,9,纯净,是,是,DE,Hanover,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
+turn://test:test@84.153.82.47:3478,84.153.82.47,1.382095,200,无,2,0.13,5,纯净,是,是,DE,Löbau,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://90.188.9.247:3478,90.188.9.247,1.592435,200,无,1,0.12,4,纯净,是,是,RU,Ulan-Ude,"Altay regional branch of OJSC ""Sibirtelecom""",AS12389 PJSC Rostelecom,否,否,正常
 turn://194.28.240.3:3478,194.28.240.3,1.748144,200,无,1,0.12,2,纯净,是,是,RU,Sapogov,"Scientific and production association ""SCAT"" Ltd.","AS51086 Scientific and production association ""SCAT"" Ltd.",否,否,正常
 turn://200.211.62.54:3478,200.211.62.51,1.120838,200,无,2,0.12,3,纯净,是,是,BR,Vila Velha,Claro S.A,AS4230 CLARO S.A.,否,否,正常
