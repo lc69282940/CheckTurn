@@ -348,6 +348,7 @@ turn://176.190.100.210:3478,176.190.100.210,0.681584,200,无,2,0.32,2,纯净,是
 turn://94.130.225.181:3478,94.130.225.181,0.694564,200,无,2,0.32,36,中性,否,是,DE,Nuremberg,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://85.10.201.49:3478,85.10.201.49,0.686232,200,无,2,0.32,47,中性,否,是,DE,Nuremberg,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://85.146.15.41:3478,85.146.15.41,1.327420,200,无,2,0.32,1,纯净,是,是,NL,Veenendaal,Odido Netherlands B.V.,AS50266 Odido Netherlands B.V.,否,否,正常
+turn://133.167.33.215:3478,133.167.33.215,1.448781,200,无,2,0.32,36,中性,否,是,JP,Osaka,SAKURA Internet Inc.,AS9371 SAKURA Internet Inc.,否,是,正常
 turn://176.137.129.241:3478,176.137.129.241,1.344135,200,无,2,0.31,7,纯净,是,是,FR,Lyon,BOUYGUES Telecom,AS5410 Bouygues Telecom SA,否,否,正常
 turn://100.42.187.110:3478,100.42.187.110,0.715297,200,无,2,0.31,38,中性,否,是,DE,Karlsruhe,Contabo GmbH,AS51167 Contabo GmbH,否,是,正常
 turn://89.168.56.99:3478,89.168.56.99,0.553011,200,无,2,0.31,95,风险,否,否,FR,Paris,Oracle Corporation,AS31898 Oracle Corporation,是,是,正常
@@ -401,6 +402,7 @@ turn://84.84.38.4:3478,84.84.38.4,0.740316,200,无,2,0.29,1,纯净,是,是,NL,Am
 turn://195.88.109.142:3478,195.88.109.133,1.240111,200,无,2,0.29,4,纯净,否,是,DE,Gäufelden,CK Software GmbH,AS57407 CK Software GmbH,否,否,正常
 turn://212.201.138.103:3478,212.201.138.103,0.685011,200,无,1,0.29,16,纯净,否,是,DE,Bielefeld,Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,AS680 Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.,否,否,正常
 turn://91.99.131.189:3478,91.99.131.189,1.209026,200,无,2,0.29,70,风险,否,是,DE,Nuremberg,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
+turn://test:test@111.171.194.230:3479,111.171.194.230,1.429231,200,无,2,0.29,5,纯净,是,是,JP,Chiyoda City,Fujitsu Limited,AS55374 FUJITSU LIMITED,否,是,正常
 turn://38.47.238.233:3478,38.47.238.233,2.053494,200,无,2,0.28,51,中性,否,是,US,Los Angeles,"Hong Kong Communications International Co., Limited","AS140227 Hong Kong Communications International Co., Limited",否,是,正常
 turn://217.197.91.175:3478,217.197.91.175,0.725064,200,无,2,0.28,77,风险,否,是,DE,Berlin,IN-BERLIN,"AS29670 Individual Network Berlin (""IN-Berlin"") e.V.",否,否,正常
 turn://134.122.137.50:3478,134.122.137.50,1.882376,200,无,2,0.28,49,中性,否,否,JP,Tokyo,CTG Server Ltd.,AS152194 CTG Server Limited,否,是,正常
@@ -458,6 +460,7 @@ turn://148.251.152.91:3478,148.251.152.91,0.736005,200,无,2,0.27,45,中性,否,
 turn://91.98.17.111:3478,91.98.17.111,0.738347,200,无,2,0.27,37,中性,否,是,DE,Nuremberg,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://135.181.250.119:3478,135.181.250.119,1.554605,200,无,2,0.27,52,中性,否,否,FI,Helsinki,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://161.33.223.52:3478,161.33.223.52,2.405476,200,无,2,0.27,21,纯净,否,否,JP,Tokyo,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
+turn://49.212.205.203:3478,49.212.205.203,1.454424,200,无,2,0.27,34,中性,否,是,JP,Osaka,SAKURA Internet Inc.,AS9371 SAKURA Internet Inc.,否,否,正常
 turn://65.109.253.7:3478,65.109.253.7,0.797981,200,无,2,0.26,40,中性,否,否,FI,Helsinki,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://62.159.24.56:3478,62.159.24.56,1.611595,200,无,2,0.26,4,纯净,是,是,DE,Rostock,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://95.216.118.105:3478,95.216.118.105,1.591173,200,无,2,0.26,34,中性,否,否,FI,Helsinki,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
@@ -556,6 +559,8 @@ turn://87.162.37.45:3478,87.162.37.45,1.195655,200,无,2,0.24,NA,未取到,未�
 turn://46.62.133.184:3478,46.62.133.184,1.688988,200,无,2,0.24,47,中性,否,否,FI,Helsinki,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://133.7.197.10:3478,133.7.197.10,1.566658,200,无,2,0.24,9,纯净,否,是,JP,Fukui-shi,"Research Organization of Information and Systems, National Institute of Informa","AS2907 Research Organization of Information and Systems, National Institute of Informatics",否,否,正常
 turn://112.175.27.14:3478,61.74.68.4,1.237026,200,无,2,0.24,9,纯净,是,是,KR,Gangnam-gu,Korea Telecom,AS4766 Korea Telecom,否,否,正常
+turn://23.159.40.233:3479,23.159.40.233,1.920111,200,无,2,0.24,2,纯净,是,是,JP,Chiyoda City,Internet Initiative Japan Inc.,AS2497 Internet Initiative Japan Inc.,否,是,正常
+turn://test:test@111.171.194.150:3478,111.171.194.150,1.649918,200,无,2,0.24,1,纯净,是,是,JP,Chiyoda City,Fujitsu Limited,AS55374 FUJITSU LIMITED,否,是,正常
 turn://146.52.90.20:3478,146.52.90.20,1.456215,200,无,2,0.23,1,纯净,是,是,DE,Landkreis Sankt Wendel,Vodafone Kabel Deutschland,AS3209 Vodafone GmbH,否,否,正常
 turn://85.192.20.72:3478,85.192.20.72,1.850400,200,无,2,0.23,3,纯净,是,是,RU,Moscow,LLC Digital Network,AS12695 LLC Digital Network,否,否,正常
 turn://89.104.114.62:3478,89.104.114.62,0.884036,200,无,2,0.23,1,纯净,否,是,RU,Moscow,Mediaoperator LLC,AS39033 Mediaoperator LLC,否,否,正常
@@ -641,6 +646,8 @@ turn://45.83.223.233:3478,45.83.222.99,0.617829,200,无,2,0.22,18,纯净,否,是
 turn://58.229.208.176:3478,58.229.208.176,0.880924,200,无,2,0.22,94,风险,是,是,KR,Seoul,SK Broadband Co Ltd,AS9318 SK Broadband Co Ltd,否,否,正常
 turn://turn:123456@213.30.217.221:3479,213.30.217.221,1.494655,200,无,2,0.22,8,纯净,是,否,NL,Breda,1&1 Versatel Deutschland GmbH,AS8881 1&1 Versatel GmbH,否,否,正常
 turn://5.255.108.190:3478,5.255.108.190,0.902700,200,无,2,0.22,50,中性,否,是,NL,Dronten,The Infrastructure Group B.V.,AS60404 Liteserver,否,是,正常
+turn://160.16.219.136:3478,160.16.219.136,1.733609,200,无,2,0.22,52,中性,否,是,JP,Tokyo,SAKURA Internet Inc.,AS9370 SAKURA Internet Inc.,否,是,正常
+turn://153.127.19.215:3478,153.127.19.215,1.730503,200,无,2,0.22,33,中性,否,是,JP,Osaka,SAKURA Internet Inc.,AS7684 SAKURA Internet Inc.,否,是,正常
 turn://test:test123@90.154.28.100:3479,90.154.28.100,0.962690,200,无,2,0.21,3,纯净,是,是,RU,Moscow,PJSC Rostelecom,AS12389 PJSC Rostelecom,否,否,正常
 turn://46.8.19.16:3478,46.8.19.16,0.988669,200,无,2,0.21,71,风险,否,否,RU,Moscow,Kontel LLC,AS204490 Kontel LLC,否,是,正常
 turn://49.212.165.193:3478,49.212.165.193,2.284450,200,无,2,0.21,38,中性,否,是,JP,Osaka,SAKURA Internet Inc.,AS9371 SAKURA Internet Inc.,否,否,正常
@@ -700,6 +707,10 @@ turn://191.253.52.40:3478,191.253.52.40,0.897790,200,无,2,0.21,6,纯净,是,是
 turn://203.183.43.235:3478,203.183.43.235,2.433285,200,无,2,0.21,6,纯净,否,是,JP,Chiyoda City,WADAX,AS4694 IDC Frontier Inc.,否,是,正常
 turn://51.254.39.3:3478,51.254.39.3,1.573763,200,无,2,0.21,42,中性,否,是,FR,Strasbourg,OVH SAS,AS16276 OVH SAS,否,是,正常
 turn://89.91.161.46:3478,89.91.161.46,1.822472,200,无,2,0.21,9,纯净,是,是,FR,Rueil-Malmaison,Bouygues Telecom ISP,AS5410 Bouygues Telecom SA,否,否,正常
+turn://133.242.169.27:3478,133.242.169.27,1.743650,200,无,2,0.21,40,中性,否,是,JP,Chiyoda City,SAKURA Internet Inc.,AS7684 SAKURA Internet Inc.,否,否,正常
+turn://153.127.22.8:3478,153.127.22.8,1.774254,200,无,2,0.21,38,中性,否,是,JP,Osaka,SAKURA Internet Inc.,AS7684 SAKURA Internet Inc.,否,是,正常
+turn://test:test@133.242.202.226:3478,133.242.202.226,1.928105,200,无,2,0.21,36,中性,否,是,JP,Chiyoda City,SAKURA Internet Inc.,AS7684 SAKURA Internet Inc.,否,否,正常
+turn://test:test@111.171.194.150:3479,111.171.194.150,1.656502,200,无,2,0.21,1,纯净,是,是,JP,Chiyoda City,Fujitsu Limited,AS55374 FUJITSU LIMITED,否,是,正常
 turn://125.133.75.24:3479,125.133.75.24,1.549902,200,无,2,0.20,3,纯净,是,是,KR,Geumcheon-gu,Korea Telecom,AS4766 Korea Telecom,否,否,正常
 turn://14.52.15.14:3478,14.52.15.14,1.897512,200,无,2,0.20,8,纯净,是,是,KR,Seoul,Korea Telecom,AS4766 Korea Telecom,否,否,正常
 turn://125.133.75.24:3478,125.133.75.24,2.033863,200,无,1,0.20,3,纯净,是,是,KR,Geumcheon-gu,Korea Telecom,AS4766 Korea Telecom,否,否,正常
@@ -755,6 +766,9 @@ turn://136.243.5.189:3478,136.243.5.189,1.074890,200,无,2,0.20,40,中性,否,�
 turn://54.37.31.168:3478,54.37.31.168,0.975300,200,无,2,0.20,64,风险,否,是,FR,Wattrelos,OVH SAS,AS16276 OVH SAS,否,是,正常
 turn://94.231.205.158:3478,94.231.205.158,2.416723,200,无,2,0.20,58,中性,否,否,DE,Frankfurt am Main,Mvps LTD,AS202448 MVPS LTD,否,是,正常
 turn://188.245.197.136:3478,188.245.197.136,1.522861,200,无,2,0.20,42,中性,否,是,DE,Falkenstein,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
+turn://49.212.137.240:3479,49.212.137.240,1.009613,200,无,2,0.20,33,中性,否,是,JP,Osaka,SAKURA Internet Inc.,AS9371 SAKURA Internet Inc.,否,否,正常
+turn://test:password@160.16.73.78:5349,160.16.73.78,1.723836,200,无,2,0.20,44,中性,否,是,JP,Tokyo,SAKURA Internet Inc.,AS9370 SAKURA Internet Inc.,否,是,正常
+turn://120.137.169.85:3478,120.137.169.85,1.890246,200,无,2,0.20,7,纯净,是,是,JP,Shizuoka,TOKAI Communications Corporation,AS10010 TOKAI Communications Corporation,否,否,正常
 turn://test:test@124.218.220.108:3478,124.218.220.108,1.078673,200,无,2,0.19,10,纯净,是,是,TW,Banqiao,Asia Pacific On-line Service Inc.,AS7482 Asia Pacific On-line Service Inc.,否,否,正常
 turn://176.126.27.130:3478,80.74.25.134,1.220449,200,无,1,0.19,88,风险,否,否,NL,Amsterdam,Clodo Cloud Service CO. L.L.C,AS216154 CLODO CLOUD SERVICE CO. L.L.C,是,是,正常
 turn://46.191.175.57:3478,46.191.175.57,1.221419,200,无,2,0.19,4,纯净,是,是,RU,Ufa,"JSC ""Ufanet""","AS24955 JSC ""Ufanet""",否,否,正常
@@ -806,6 +820,7 @@ turn://159.195.75.35:3478,159.195.75.35,1.075262,200,无,2,0.19,57,中性,否,�
 turn://85.190.102.231:3478,85.190.102.231,3.071241,200,无,2,0.19,60,中性,否,是,DE,Leipzig,dogado GmbH,AS8648 dogado GmbH,否,是,正常
 turn://134.185.109.124:3478,134.185.109.124,2.095135,200,无,1,0.19,87,风险,否,否,KR,Chuncheon,Oracle Corporation,AS31898 Oracle Corporation,是,是,正常
 turn://5.9.96.209:3478,5.9.96.209,1.516258,200,无,2,0.19,38,中性,否,是,DE,Falkenstein,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
+turn://133.125.46.128:3478,133.125.46.128,2.077060,200,无,2,0.19,62,风险,否,是,JP,Chiyoda City,SAKURA Internet Inc.,AS7684 SAKURA Internet Inc.,否,否,正常
 turn://153.51.115.239:3478,153.51.115.239,1.748544,200,无,1,0.18,37,中性,否,是,RU,Moscow,Yandex.Cloud LLC,AS200350 Yandex.Cloud LLC,否,是,正常
 turn://87.242.102.230:3478,87.242.102.230,1.179173,200,无,1,0.18,55,中性,否,是,RU,Moscow,"""Cloud Technologies"" LLC trading as Cloud.ru","AS208677 ""Cloud Technologies"" LLC trading as Cloud.ru",否,是,正常
 turn://188.43.232.65:3478,188.43.232.65,1.086015,200,无,1,0.18,NA,未取到,未取到,未取到,RU,St Petersburg,Joint Stock Company TransTeleCom,AS20485 Joint Stock Company TransTeleCom,否,否,正常
@@ -850,6 +865,9 @@ turn://185.183.184.15:3478,185.183.184.15,1.157583,200,无,2,0.18,2,纯净,是,�
 turn://159.223.63.184:3478,159.223.63.184,2.681207,200,无,2,0.18,67,风险,否,否,SG,Singapore,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",否,是,正常
 turn://65.21.240.166:3478,65.21.240.166,1.431781,200,无,2,0.18,42,中性,否,否,FI,Helsinki,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://test:test@114.35.171.124:3478,114.35.171.124,1.405610,200,无,2,0.18,8,纯净,是,是,TW,Taipei,"Chunghwa Telecom Co., Ltd.",AS3462 Data Communication Business Group,否,否,正常
+turn://23.159.40.233:3478,23.159.40.233,1.291277,200,无,2,0.18,2,纯净,是,是,JP,Chiyoda City,Internet Initiative Japan Inc.,AS2497 Internet Initiative Japan Inc.,否,是,正常
+turn://60.226.153.211:3478,60.226.153.211,2.502503,200,无,1,0.18,2,纯净,是,是,AU,Brisbane,Telstra Limited,AS1221 Telstra Limited,否,否,正常
+turn://113.211.41.251:3478,113.211.41.251,2.149994,200,无,2,0.18,8,纯净,是,是,MY,Kuala Lumpur,Maxis Broadband Sdn.Bhd,AS9534 Binariang Berhad,否,否,正常
 turn://163.47.131.237:5349,163.47.131.237,1.173275,200,无,1,0.17,5,纯净,是,是,NZ,Auckland,Vetta Group,AS64073 Vetta Group,否,否,正常
 turn://152.67.201.94:3478,152.67.201.94,2.636253,200,无,2,0.17,72,风险,否,否,KR,Chuncheon,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
 turn://163.47.131.236:3478,163.47.131.237,1.155384,200,无,1,0.17,5,纯净,是,是,NZ,Auckland,Vetta Group,AS64073 Vetta Group,否,否,正常
@@ -892,6 +910,7 @@ turn://154.61.69.121:3478,154.61.69.121,3.297666,200,无,2,0.17,23,纯净,否,�
 turn://45.165.79.251:3478,45.165.79.251,2.438627,200,无,2,0.17,2,纯净,是,是,BR,São Paulo,R. RODRIGUES DOS SANTOS PROVEDORES DE INTERNET,AS268661 INFRANET FIBRA,否,否,正常
 turn://45.231.240.18:3478,45.231.240.18,1.900544,200,无,2,0.17,8,纯净,是,是,BR,Apiaí,Vale Telecom,AS267234 Vale Internet e TV,否,否,正常
 turn://195.228.155.226:3478,195.228.155.226,1.207821,200,无,2,0.17,4,纯净,是,是,HU,Budapest,Magyar Telekom plc.,AS5483 Magyar Telekom Plc.,否,是,正常
+turn://103.77.152.157:3478,103.77.152.157,2.308304,200,无,2,0.17,8,纯净,是,是,IN,Navi Mumbai,Intech Infosolutions,AS58678 Intech Online Private Limited,否,否,正常
 turn://94.159.16.24:3478,94.159.16.24,2.158521,200,无,1,0.16,35,中性,否,是,RU,Moscow,"""NetCom-R"" LLC","AS49531 ""NetCom-R"" LLC",否,否,正常
 turn://152.32.219.84:3478,152.32.219.84,2.340083,200,无,2,0.16,69,风险,否,否,SG,Singapore,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,否,是,正常
 turn://118.70.144.77:3478,118.70.144.77,2.718403,200,无,2,0.16,92,风险,是,是,VN,Hanoi,FPT Telecom Company,AS18403 FPT Telecom Company,否,否,正常
@@ -977,6 +996,9 @@ turn://140.245.96.120:3478,140.245.96.120,3.688969,200,无,2,0.15,47,中性,否,
 turn://102.134.55.88:3478,102.134.55.88,2.271892,200,无,2,0.15,26,中性,否,是,KR,Seoul,Enterprise network,AS42960 VH Global Limited,否,否,正常
 turn://83.68.35.165:3478,83.68.35.165,3.292095,200,无,2,0.15,10,纯净,是,是,RU,St Petersburg,SeaExpress Ltd,AS31444 SeaExpress Ltd.,否,否,正常
 turn://181.215.211.178:3478,181.215.211.178,3.396781,200,无,1,0.15,12,纯净,否,否,BR,Chapecó,Ferenz Networks,AS266400 Ferenz Networks,否,是,正常
+turn://159.196.178.140:3478,159.196.178.140,2.405457,200,无,1,0.15,7,纯净,是,是,AU,Burwood,Aussie Broadband,AS4764 Aussie Fibre Pty Ltd,否,否,正常
+turn://103.99.150.58:3478,103.99.150.58,2.567373,200,无,2,0.15,3,纯净,是,是,IN,Coimbatore,Skylink Fibernet Private Limited,AS135139 Skylink Fibernet Private Limited,否,否,正常
+turn://103.77.152.157:3479,103.77.152.157,2.245307,200,无,2,0.15,8,纯净,是,是,IN,Navi Mumbai,Intech Infosolutions,AS58678 Intech Online Private Limited,否,否,正常
 turn://103.127.132.72:3478,103.127.132.72,2.923717,200,无,2,0.14,54,中性,否,是,ID,Bogor,PT Biznet Gio Nusantara,AS133800 PT Biznet Gio Nusantara,否,否,正常
 turn://103.177.120.72:3479,103.177.120.72,1.361964,200,无,2,0.14,6,纯净,是,是,IN,New Delhi,Budhiraja Internet Services,AS133982 Excitel Broadband Private Limited,否,否,正常
 turn://34.143.164.85:3478,34.143.164.85,2.624472,200,无,2,0.14,40,中性,否,否,SG,Singapore,Google LLC,AS396982 Google LLC,否,是,正常
@@ -1011,6 +1033,8 @@ turn://203.170.129.43:3478,203.170.129.43,3.938975,200,无,2,0.14,52,中性,否,
 turn://177.234.164.246:3478,177.234.164.246,1.211124,200,无,1,0.14,1,纯净,是,是,BR,Bom Jesus da Lapa,Barbosa & Costa Ltda,AS263250 Barbosa & Costa Ltda,否,否,正常
 turn://43.159.38.237:3478,43.159.38.237,3.098988,200,无,2,0.14,39,中性,否,是,SG,Singapore,Shenzhen Tencent Computer Systems Company Limited,"AS132203 Tencent Building, Kejizhongyi Avenue",否,是,正常
 turn://177.125.244.38:3478,177.125.244.38,2.482171,200,无,1,0.14,3,纯净,是,是,BR,Itapiranga,Nedel Telecom,AS262360 NEDEL TELECOM,否,否,正常
+turn://test:test123@157.211.248.74:3478,157.211.248.74,2.638284,200,无,1,0.14,5,纯净,是,是,AU,Sydney,Aussie Fibre Pty Ltd,AS4764 Aussie Fibre Pty Ltd,否,否,正常
+turn://103.99.150.58:3479,103.99.150.58,2.488081,200,无,2,0.14,3,纯净,是,是,IN,Coimbatore,Skylink Fibernet Private Limited,AS135139 Skylink Fibernet Private Limited,否,否,正常
 turn://182.72.0.118:3478,182.72.0.118,2.446334,200,无,2,0.13,13,纯净,是,是,IN,Pune,Bharti Airtel,AS9498 BHARTI Airtel Ltd.,否,否,正常
 turn://139.5.241.88:3478,139.5.241.88,1.540249,200,无,2,0.13,4,纯净,是,是,IN,New Delhi,Excitel Broadband Private Limited,AS133982 Excitel Broadband Private Limited,否,否,正常
 turn://14.225.44.241:3478,14.225.44.241,1.482932,200,无,1,0.13,25,纯净,否,是,VN,Hanoi,Vietnam Posts and Telecommunications Group,AS135905 VIETNAM POSTS AND TELECOMMUNICATIONS GROUP,否,否,正常
@@ -1023,6 +1047,8 @@ turn://106.51.127.70:3478,106.51.127.70,3.713439,200,无,1,0.13,11,纯净,是,�
 turn://59.98.1.243:3478,59.98.1.243,3.423225,200,无,2,0.13,20,纯净,否,是,IN,Kolkata,BSNL Internet,AS9829 National Internet Backbone,否,否,正常
 turn://93.188.81.227:3478,93.188.81.227,1.887937,200,无,1,0.13,6,纯净,是,是,UZ,Tashkent,"""Uzbektelekom"" Joint Stock Company","AS8193 ""Uzbektelekom"" Joint Stock Company",否,否,正常
 turn://103.204.200.67:3478,103.204.200.67,3.044096,200,无,1,0.13,9,纯净,否,是,BD,Dhaka,BDPEER,AS134983 BDPEER,否,否,正常
+turn://59.99.112.230:3478,59.99.112.230,2.443483,200,无,1,0.13,56,中性,否,是,IN,Chandigarh,BSNL Internet,AS9829 National Internet Backbone,否,否,正常
+turn://test:test123@180.151.69.4:3478,180.151.69.3,1.646078,200,无,1,0.13,7,纯净,是,是,IN,New Delhi,Shyam Spectra Pvt Ltd,AS10029 SHYAM SPECTRA PVT LTD,否,否,正常
 turn://test:test@84.153.82.47:5349,84.153.82.47,1.373011,200,无,1,0.12,5,纯净,是,是,DE,Löbau,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://1.23.83.2:3478,1.23.83.2,3.073871,200,无,1,0.12,34,中性,是,是,IN,Ahmedabad,Tikona Infinet Ltd.,AS45528 Tikona Infinet Ltd.,否,否,正常
 turn://114.207.112.73:3478,114.207.112.73,2.773448,200,无,1,0.12,9,纯净,是,是,KR,Incheon,SK Broadband Co Ltd,AS9318 SK Broadband Co Ltd,否,否,正常
@@ -1032,6 +1058,8 @@ turn://103.177.120.72:3478,103.177.120.72,1.604978,200,无,1,0.12,6,纯净,是,�
 turn://210.212.193.235:3478,210.212.193.235,4.113393,200,无,1,0.12,4,纯净,否,是,IN,Gadhinglaj,BSNL Internet,AS9829 National Internet Backbone,否,否,正常
 turn://112.175.27.114:3479,61.74.68.4,1.287978,200,无,2,0.12,9,纯净,是,是,KR,Gangnam-gu,Korea Telecom,AS4766 Korea Telecom,否,否,正常
 turn://194.28.240.3:3478,194.28.240.3,1.775565,200,无,1,0.12,2,纯净,是,是,RU,Sapogov,"Scientific and production association ""SCAT"" Ltd.","AS51086 Scientific and production association ""SCAT"" Ltd.",否,否,正常
+turn://153.182.184.159:3478,153.182.184.159,2.360104,200,无,2,0.12,4,纯净,是,是,JP,Tokyo,NTT Communications Corporation,"AS4713 NTT DOCOMO BUSINESS,Inc.",否,否,正常
+turn://test:test123@180.151.69.4:5349,180.151.69.3,2.456368,200,无,1,0.12,7,纯净,是,是,IN,New Delhi,Shyam Spectra Pvt Ltd,AS10029 SHYAM SPECTRA PVT LTD,否,否,正常
 turn://test:test@42.200.87.184:3478,42.200.87.184,1.362581,200,无,2,0.11,10,纯净,是,是,HK,Central,PCCW IMSBiz,AS4760 HKT Limited,否,否,正常
 turn://198.50.202.86:3478,198.50.202.86,0.444359,200,无,2,0.11,37,中性,否,是,CO,Bogotá,OVH SAS,AS16276 OVH SAS,否,是,正常
 turn://61.74.68.17:3479,61.74.68.17,1.439895,200,无,2,0.10,3,纯净,是,是,KR,Gangnam-gu,Korea Telecom,AS4766 Korea Telecom,否,否,正常
