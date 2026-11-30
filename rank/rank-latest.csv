@@ -563,6 +563,8 @@ turn://133.7.197.10:3478,133.7.197.10,1.566658,200,无,2,0.24,9,纯净,否,是,J
 turn://112.175.27.14:3478,61.74.68.4,1.237026,200,无,2,0.24,9,纯净,是,是,KR,Gangnam-gu,Korea Telecom,AS4766 Korea Telecom,否,否,正常
 turn://23.159.40.233:3479,23.159.40.233,1.920111,200,无,2,0.24,2,纯净,是,是,JP,Chiyoda City,Internet Initiative Japan Inc.,AS2497 Internet Initiative Japan Inc.,否,是,正常
 turn://test:test@111.171.194.150:3478,111.171.194.150,1.649918,200,无,2,0.24,1,纯净,是,是,JP,Chiyoda City,Fujitsu Limited,AS55374 FUJITSU LIMITED,否,是,正常
+turn://89.47.113.99:3478,89.47.113.99,1.538468,200,无,2,0.24,10,纯净,是,否,TR,Istanbul,KEYUBU Internet ve Bilisim Tic. Ltd. Sti.,AS210538 KEYUBU Internet ve Bilisim Tic. Ltd. Sti.,否,否,正常
+turn://188.132.198.7:3478,188.132.198.7,1.565614,200,无,2,0.24,49,中性,否,是,TR,Istanbul,Hosting Dunyam Bilisim Teknolojileri Ticaret Limited Sirketi,AS212219 HOSTING DUNYAM,否,是,正常
 turn://146.52.90.20:3478,146.52.90.20,1.456215,200,无,2,0.23,1,纯净,是,是,DE,Landkreis Sankt Wendel,Vodafone Kabel Deutschland,AS3209 Vodafone GmbH,否,否,正常
 turn://85.192.20.72:3478,85.192.20.72,1.850400,200,无,2,0.23,3,纯净,是,是,RU,Moscow,LLC Digital Network,AS12695 LLC Digital Network,否,否,正常
 turn://89.104.114.62:3478,89.104.114.62,0.884036,200,无,2,0.23,1,纯净,否,是,RU,Moscow,Mediaoperator LLC,AS39033 Mediaoperator LLC,否,否,正常
@@ -824,6 +826,8 @@ turn://85.190.102.231:3478,85.190.102.231,3.071241,200,无,2,0.19,60,中性,否,
 turn://134.185.109.124:3478,134.185.109.124,2.095135,200,无,1,0.19,87,风险,否,否,KR,Chuncheon,Oracle Corporation,AS31898 Oracle Corporation,是,是,正常
 turn://5.9.96.209:3478,5.9.96.209,1.516258,200,无,2,0.19,38,中性,否,是,DE,Falkenstein,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://133.125.46.128:3478,133.125.46.128,2.077060,200,无,2,0.19,62,风险,否,是,JP,Chiyoda City,SAKURA Internet Inc.,AS7684 SAKURA Internet Inc.,否,否,正常
+turn://195.87.137.241:3478,195.87.137.241,1.836477,200,无,2,0.19,7,纯净,是,是,TR,Yalova,VFNET,AS15924 Vodafone Net Iletisim Hizmetler AS,否,否,正常
+turn://188.132.204.95:3478,188.132.204.95,1.732090,200,无,2,0.19,29,中性,否,是,TR,Samandıra,Sadecehosting,AS42910 PremierDC Veri Merkezi Anonim Sirketi,否,是,正常
 turn://153.51.115.239:3478,153.51.115.239,1.748544,200,无,1,0.18,37,中性,否,是,RU,Moscow,Yandex.Cloud LLC,AS200350 Yandex.Cloud LLC,否,是,正常
 turn://87.242.102.230:3478,87.242.102.230,1.179173,200,无,1,0.18,55,中性,否,是,RU,Moscow,"""Cloud Technologies"" LLC trading as Cloud.ru","AS208677 ""Cloud Technologies"" LLC trading as Cloud.ru",否,是,正常
 turn://188.43.232.65:3478,188.43.232.65,1.086015,200,无,1,0.18,NA,未取到,未取到,未取到,RU,St Petersburg,Joint Stock Company TransTeleCom,AS20485 Joint Stock Company TransTeleCom,否,否,正常
@@ -914,6 +918,8 @@ turn://45.165.79.251:3478,45.165.79.251,2.438627,200,无,2,0.17,2,纯净,是,是
 turn://45.231.240.18:3478,45.231.240.18,1.900544,200,无,2,0.17,8,纯净,是,是,BR,Apiaí,Vale Telecom,AS267234 Vale Internet e TV,否,否,正常
 turn://195.228.155.226:3478,195.228.155.226,1.207821,200,无,2,0.17,4,纯净,是,是,HU,Budapest,Magyar Telekom plc.,AS5483 Magyar Telekom Plc.,否,是,正常
 turn://103.77.152.157:3478,103.77.152.157,2.308304,200,无,2,0.17,8,纯净,是,是,IN,Navi Mumbai,Intech Infosolutions,AS58678 Intech Online Private Limited,否,否,正常
+turn://185.157.46.205:3478,185.157.46.205,1.820043,200,无,2,0.17,9,纯净,是,否,TR,Bursa,Vodafone Net Iletisim Hizmetler AS,AS15924 Vodafone Net Iletisim Hizmetler AS,否,否,正常
+turn://213.248.164.216:3478,213.248.164.216,1.810450,200,无,1,0.17,2,纯净,是,是,TR,Antalya,Vodafone Net DSL - ANTALYA,AS8386 Vodafone Net Iletisim Hizmetler AS,否,否,正常
 turn://94.159.16.24:3478,94.159.16.24,2.158521,200,无,1,0.16,35,中性,否,是,RU,Moscow,"""NetCom-R"" LLC","AS49531 ""NetCom-R"" LLC",否,否,正常
 turn://152.32.219.84:3478,152.32.219.84,2.340083,200,无,2,0.16,69,风险,否,否,SG,Singapore,UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,AS135377 UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,否,是,正常
 turn://118.70.144.77:3478,118.70.144.77,2.718403,200,无,2,0.16,92,风险,是,是,VN,Hanoi,FPT Telecom Company,AS18403 FPT Telecom Company,否,否,正常
