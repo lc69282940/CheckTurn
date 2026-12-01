@@ -918,6 +918,7 @@ turn://139.59.234.68:3478,139.59.234.68,4.334738,200,无,2,0.17,62,风险,否,�
 turn://13.124.160.121:3478,13.124.160.121,2.109009,200,无,2,0.17,38,中性,否,否,KR,Incheon,Incheon,Amazon Technologies Inc.,"AS16509 Amazon.com, Inc.",否,是,正常
 turn://test:test123@90.154.28.100:3478,90.154.28.100,1.201620,200,无,2,0.17,3,纯净,是,是,RU,Moscow,Moscow,PJSC Rostelecom,AS12389 PJSC Rostelecom,否,否,正常
 turn://163.47.131.237:5349,163.47.131.236,1.188002,200,无,1,0.17,9,纯净,是,是,NZ,Auckland,Auckland,Vetta Group,AS64073 Vetta Group,否,否,正常
+turn://108.41.191.93:3478,108.41.191.93,1.447428,200,无,1,0.17,NA,未取到,未取到,未取到,US,Mount Kisco,New York,Verizon Communications,AS701 Verizon Business,否,否,正常
 turn://194.110.54.203:3478,194.110.54.203,1.444469,200,无,1,0.16,38,中性,否,是,KZ,Almaty,Almaty,PS Internet Company LLP,AS48716 PS Internet Company LLP,否,是,正常
 turn://52.221.188.216:3478,52.221.188.216,1.277173,200,无,2,0.16,67,风险,否,否,SG,Singapore,Central Singapore,"Amazon.com, Inc.","AS16509 Amazon.com, Inc.",否,是,正常
 turn://51.79.250.8:3478,51.79.250.8,3.970060,200,无,2,0.16,58,中性,否,否,SG,Singapore,Central Singapore,OVH SAS,AS16276 OVH SAS,否,是,正常
