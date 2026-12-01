@@ -29,7 +29,7 @@ turn://user:pass@1.2.3.4:3478        # 带账号密码
 | gemini_code / gemini_blocked | Gemini 探测 | 200 + no = Gemini 可用 |
 | burst_ok | 2 并发突发成功数 | 2 = 能扛并发 |
 | 带宽MB/s | 带宽 MB/s（由测速 B/s 换算） | 越大越好，0 淘汰 |
-| country / city / isp / as | 归属地 | country 必须在 Gemini 支持区（US/BR/JP…），CN/HK/MO/RU 淘汰 |
+| country / state / city / isp / as | 归属地 | country 必须在 Gemini 支持区（US/BR/JP…），CN/HK/MO/RU 淘汰；state 来自 ip-api regionName，如 California |
 | proxy_flag / hosting_flag | ip-api 风控标记 | true = 机房/代理段，纯净度扣分项 |
 | verdict | 综合判定 | **正常 = Google 通 + 无大陆跳转**；跳转异常 = Google 200 但跳转异常 |
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # mail_top5.py — 海选结束后把 Top5 表格 + 全量 rank.csv 附件发到邮箱（中文列版）
 # 凭据来自 GitHub Secrets: SMTP_HOST / SMTP_PORT / SMTP_USER / SMTP_PASS / MAIL_TO
-# 列布局对应 sweep.sh v3.2（18 列，全中文表头，带宽列 = MB/s）
+# 列布局对应 sweep.sh v3.4（19 列，全中文表头，带宽列 = MB/s）
 import csv, os, smtplib, ssl, sys
 from datetime import datetime, timedelta, timezone
 from email.mime.application import MIMEApplication
@@ -95,7 +95,7 @@ subject = f"【TURN海选】Top{len(top5)} + 全量排名 {now}（正常 {len(pa
 trs = ""
 for i, x in enumerate(top5, 1):
     trs += (f"<tr><td>{i}</td><td><code>{x[0]}</code></td><td>{x[1]}</td>"
-            f"<td>{x[11]}</td><td>{x[12]}</td><td>{x[13]}</td>"
+            f"<td>{x[11]}</td><td>{x[12]}</td><td>{x[14]}</td>"
             f"<td>{x[2]}</td><td>{bw_mb(x):.2f}</td><td>{x[7]}</td><td>{x[3]} / {x[4]}</td>"
             f"<td>{'✅' if x[-1] == '正常' else x[-1]}</td></tr>")
 

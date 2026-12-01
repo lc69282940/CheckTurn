@@ -1,5 +1,5 @@
 #!/bin/bash
-# sweep.sh v3.3 — TURN 中继海选（GitHub Actions / 任意 Linux）中文输出版
+# sweep.sh v3.4 — TURN 中继海选（GitHub Actions / 任意 Linux）中文输出版
 # 每台中继测：出口IP+纯净度(IPPure) → Google 单请求（可达性+大陆跳转判定）→ 并发突发 → 带宽
 # 输出 rank.csv：带宽列统一为 MB/s（由 B/s 换算）
 # 判定: 正常 = Google 200 且无大陆跳转；大陆判定 = 被 Google 判定中国大陆（当天直接移除候选）
@@ -156,7 +156,7 @@ done
 wait
 
 # ---------- 合并 ----------
-HDR="中继,出口IP,延迟秒,Google状态码,Google跳转,并发,带宽MB/s,风控值,纯净度,是否家宽,是否原生,国家,城市,运营商,AS,代理标记,机房标记,判定"
+HDR="中继,出口IP,延迟秒,Google状态码,Google跳转,并发,带宽MB/s,风控值,纯净度,是否家宽,是否原生,国家,城市,州,运营商,AS,代理标记,机房标记,判定"
 cat "$WORK"/out.*.csv > "$WORK/merged.csv"
 ALIVE=$(grep -cvE ',(不通|需要账密|不可达|大陆判定),' "$WORK/merged.csv" || true)
 echo "存活: $ALIVE / $TOTAL"
@@ -173,7 +173,7 @@ geo = {}
 for i in range(0, len(ips), 15):
     chunk = ips[i:i+15]
     req = urllib.request.Request(
-        "http://ip-api.com/batch?fields=status,countryCode,city,isp,org,as,proxy,hosting,query",
+        "http://ip-api.com/batch?fields=status,countryCode,city,regionName,isp,org,as,proxy,hosting,query",
         data=json.dumps(chunk).encode(),
         headers={"Content-Type": "application/json"})
     try:
@@ -239,7 +239,7 @@ for r in rows:
     bcast = native(r[9]) if len(r) > 9 else ""
     bw = to_mb(r[6]) if len(r) > 6 else ""
     out = (r[:6] + [bw] + r[7:8] + [purity(fs), resi, bcast] +
-           [g.get("countryCode", ""), g.get("city", ""), g.get("isp", ""),
+           [g.get("countryCode", ""), g.get("city", ""), g.get("regionName", ""), g.get("isp", ""),
             g.get("as", ""), yn(g.get("proxy")), yn(g.get("hosting")), verdict])
     w.writerow(out)
     # 干净版：仅 判定=正常 且带宽>0；同一中继重复候选只保留带宽最高的一行
