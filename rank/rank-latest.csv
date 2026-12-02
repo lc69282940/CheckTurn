@@ -1,4 +1,4 @@
-﻿中继,出口IP,延迟秒,Google状态码,Google跳转,并发,带宽MB/s,风控值,纯净度,是否家宽,是否原生,国家,城市,运营商,AS,代理标记,机房标记,判定
+﻿中继,出口IP,延迟秒,Google状态码,Google跳转,并发,带宽MB/s,风控值,纯净度,是否家宽,是否原生,国家,城市,州,运营商,AS,代理标记,机房标记,判定
 turn://167.99.166.244:3478,167.99.166.244,2.028199,200,无,2,7.22,31,中性,否,是,US,Santa Clara,California,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",否,是,正常
 turn://178.156.143.214:3478,178.156.143.214,1.289165,200,无,2,6.02,48,中性,否,否,US,Ashburn,Virginia,Hetzner Online GmbH,AS213230 Hetzner Online GmbH,否,是,正常
 turn://178.156.251.236:3478,178.156.251.236,0.073393,200,无,2,4.35,38,中性,否,否,US,Ashburn,Virginia,Hetzner Online GmbH,AS213230 Hetzner Online GmbH,否,是,正常
