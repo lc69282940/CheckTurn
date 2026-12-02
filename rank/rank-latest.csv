@@ -988,6 +988,7 @@ turn://110.4.40.110:3478,110.4.40.110,3.216027,200,无,2,0.15,39,中性,否,是,
 turn://151.245.106.16:3478,151.245.106.16,3.546294,200,无,2,0.15,48,中性,否,否,KR,Seoul,Seoul,HostHatch,"AS63473 HostHatch, LLC",是,是,正常
 turn://165.22.245.104:3478,165.22.245.104,2.280767,200,无,2,0.15,NA,未取到,未取到,未取到,SG,Singapore,South West,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",是,是,正常
 turn://test:test@114.35.238.200:3478,114.35.238.200,4.014180,200,无,2,0.15,16,纯净,是,是,TW,Kaohsiung,Kaohsiung,"Chunghwa Telecom Co., Ltd.",AS3462 Data Communication Business Group,否,否,正常
+turn://13.250.210.23:3478,13.250.210.23,2.304684,200,无,2,0.15,39,中性,否,否,SG,Singapore,Central Singapore,"Amazon.com, Inc.","AS16509 Amazon.com, Inc.",否,是,正常
 turn://154.160.98.13:3478,154.160.98.13,2.207942,200,无,1,0.14,NA,未取到,未取到,未取到,GH,Accra,Greater Accra Region,Scancom Limited,AS30986 Scancom Limited,否,否,正常
 turn://178.205.129.124:3478,178.205.129.124,1.457476,200,无,1,0.14,0,纯净,是,是,RU,Kazan',Tatarstan Republic,TATTELECOM,"AS28840 PJSC ""TATTELECOM""",否,否,正常
 turn://94.41.16.172:3478,94.41.16.172,1.506983,200,无,1,0.14,5,纯净,是,是,RU,Ufa,Bashkortostan Republic,"JSC ""Ufanet""","AS24955 JSC ""Ufanet""",否,否,正常
