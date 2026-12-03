@@ -445,3 +445,95 @@ func TestSocksShutdownClosesConnectionAtLimit(t *testing.T) {
 		t.Fatalf("accepted SOCKS connection was not closed: %v", err)
 	}
 }
+
+func TestSocksTurnForwardsReplyAfterClientHalfClose(t *testing.T) {
+	relay, err := net.ListenTCP("tcp4", &net.TCPAddr{IP: net.IPv4(127, 0, 0, 1)})
+	if err != nil {
+		t.Fatal(err)
+	}
+	t.Cleanup(func() { _ = relay.Close() })
+	if err := relay.SetDeadline(time.Now().Add(testTimeout)); err != nil {
+		t.Fatal(err)
+	}
+	acceptRelay := func() *net.TCPConn {
+		t.Helper()
+		conn, err := relay.AcceptTCP()
+		if err != nil {
+			t.Fatal(err)
+		}
+		t.Cleanup(func() { _ = conn.Close() })
+		if err := conn.SetDeadline(time.Now().Add(testTimeout)); err != nil {
+			t.Fatal(err)
+		}
+		return conn
+	}
+
+	socks, err := net.Listen("tcp4", "127.0.0.1:0")
+	if err != nil {
+		t.Fatal(err)
+	}
+	t.Cleanup(func() { _ = socks.Close() })
+	b := newBridge(context.Background(), relay.Addr().String(), "", "", 1)
+	t.Cleanup(b.close)
+	served := make(chan error, 1)
+	go func() { served <- socksServe(socks, b, 1) }()
+
+	clientConn, err := net.DialTimeout("tcp4", socks.Addr().String(), testTimeout)
+	if err != nil {
+		t.Fatal(err)
+	}
+	client := clientConn.(*net.TCPConn)
+	t.Cleanup(func() { _ = client.Close() })
+	if err := client.SetDeadline(time.Now().Add(testTimeout)); err != nil {
+		t.Fatal(err)
+	}
+	testWrite(t, client, []byte{5, 1, 0})
+	var method [2]byte
+	if _, err := io.ReadFull(client, method[:]); err != nil || method != [2]byte{5, 0} {
+		t.Fatalf("SOCKS greeting: %v, %v", method, err)
+	}
+	testWrite(t, client, []byte{5, 1, 0, 1, 127, 0, 0, 1, 0, 80})
+
+	control := acceptRelay()
+	connectionID := []byte{1, 2, 3, 4}
+	for _, wantMethod := range []uint16{mAllocate, mPerms, mConnect} {
+		request := testRead(t, control)
+		if request.typ != wantMethod {
+			t.Fatalf("control request type %#x, want %#x", request.typ, wantMethod)
+		}
+		var attrs [][]byte
+		if wantMethod == mConnect {
+			attrs = append(attrs, attr(aConnID, connectionID))
+		}
+		testWrite(t, control, testFrame(t, wantMethod|0x0100, request.id, attrs...))
+	}
+	data := acceptRelay()
+	bind := testRead(t, data)
+	if bind.typ != mConnBind || !bytes.Equal(findAttr(bind, aConnID), connectionID) {
+		t.Fatal("ConnectionBind did not use the allocated connection ID")
+	}
+	testWrite(t, data, testFrame(t, mConnBind|0x0100, bind.id))
+	var reply [10]byte
+	if _, err := io.ReadFull(client, reply[:]); err != nil || reply[0] != 5 || reply[1] != 0 {
+		t.Fatalf("SOCKS CONNECT reply: %v, %v", reply, err)
+	}
+
+	testWrite(t, client, []byte("request"))
+	if err := client.CloseWrite(); err != nil {
+		t.Fatal(err)
+	}
+	if received, err := io.ReadAll(data); err != nil || string(received) != "request" {
+		t.Fatalf("relay data before EOF: %q, %v", received, err)
+	}
+	testWrite(t, data, []byte("response"))
+	if err := data.CloseWrite(); err != nil {
+		t.Fatal(err)
+	}
+	if received, err := io.ReadAll(client); err != nil || string(received) != "response" {
+		t.Fatalf("SOCKS data after half-close: %q, %v", received, err)
+	}
+	b.cancel()
+	if err := await(t, served); err != nil {
+		t.Fatal(err)
+	}
+}
