@@ -6,7 +6,7 @@ on:
     - cron: "17 21 * * *"   # 每天 UTC 21:17 = 北京 05:17（避开整点，减少 schedule 排队延迟）
 
 permissions:
-  contents: write
+  contents: read
 
 # 同一时间只跑一轮，避免两次运行同时改 candidates/rank 并互相 push 冲突
 concurrency:
@@ -27,6 +27,8 @@ jobs:
         shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7
         with:
@@ -59,6 +61,8 @@ jobs:
           if-no-files-found: ignore
 
   merge:
+    permissions:
+      contents: write
     needs: sweep
     if: always()
     runs-on: ubuntu-latest

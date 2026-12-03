@@ -5,7 +5,7 @@ on:
     types: [incremental-sweep]
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: turnrank-sweep
@@ -25,6 +25,8 @@ jobs:
         shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-go@v7
         with:
@@ -65,6 +67,8 @@ jobs:
           if-no-files-found: ignore
 
   merge:
+    permissions:
+      contents: write
     needs: sweep
     if: always()
     runs-on: ubuntu-latest
