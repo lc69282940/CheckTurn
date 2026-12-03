@@ -9,14 +9,50 @@ permissions:
 
 concurrency:
   group: turnrank-sweep
-  cancel-in-progress: false
+  queue: max
 
 env:
   SHARDS: 16
   WORKERS: 16
 
 jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      observed-at: ${{ steps.snapshot.outputs.observed-at }}
+    steps:
+      - name: Capture candidate payload
+        id: snapshot
+        env:
+          PAYLOAD: ${{ toJSON(github.event.client_payload.candidates) }}
+        run: |
+          python3 - "$RUNNER_TEMP/candidates.txt" <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          import sys
+
+          value = json.loads(os.environ["PAYLOAD"])
+          if isinstance(value, str):
+              lines = value.splitlines()
+          elif isinstance(value, list) and all(isinstance(line, str) and "\n" not in line and "\r" not in line for line in value):
+              lines = value
+          else:
+              sys.exit("candidates must be text or an array of candidate lines")
+          Path(sys.argv[1]).write_text("".join(line + "\n" for line in lines), encoding="utf-8")
+          PY
+          echo "observed-at=$(date -u +'%Y-%m-%dT%H:%M:%SZ')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: sweep-input
+          path: ${{ runner.temp }}/candidates.txt
+          retention-days: 1
+          if-no-files-found: error
+          overwrite: true
+
   sweep:
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
@@ -27,70 +63,74 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-
       - uses: actions/setup-go@v7
         with:
-          go-version: "stable"
+          go-version: stable
           cache: false
-
+      - uses: actions/download-artifact@v8
+        with:
+          name: sweep-input
+          path: ${{ runner.temp }}/input
       - name: Build turnbridge
         run: go build -o turnbridge .
-
-      - name: Prepare incremental candidates
+      - name: Sweep shard
         env:
-          PAYLOAD: ${{ toJSON(github.event.client_payload.candidates) }}
+          SHARD: ${{ matrix.shard }}
         run: |
-          mkdir -p "$RUNNER_TEMP"
-          printf '%s' "$PAYLOAD" | python3 -c 'import json,sys; data=json.load(sys.stdin); values=data if isinstance(data,list) else [data]; print("\n".join(str(v).strip() for v in values if str(v).strip()))' > "$RUNNER_TEMP/candidates-in.txt"
-          wc -l "$RUNNER_TEMP/candidates-in.txt"
-
-      - name: Shard candidates
-        run: python3 shard_candidates.py "${{ matrix.shard }}" "$SHARDS" "$RUNNER_TEMP/candidates-in.txt" "$RUNNER_TEMP/cands.txt"
-
-      - name: Sweep relays
-        run: |
-          if [ ! -s "$RUNNER_TEMP/cands.txt" ]; then
-            echo "shard empty, skip"
-            exit 0
-          fi
-          bash sweep.sh "$RUNNER_TEMP/cands.txt" "$RUNNER_TEMP/rank-${{ matrix.shard }}.csv" "$WORKERS" "$RUNNER_TEMP/clean-${{ matrix.shard }}.csv"
-
-      - name: Upload shard result
-        if: always()
-        uses: actions/upload-artifact@v7
+          python3 shard_candidates.py "$SHARD" "$SHARDS" "$RUNNER_TEMP/input/candidates.txt" "$RUNNER_TEMP/cands.txt"
+          bash sweep.sh "$RUNNER_TEMP/cands.txt" "$RUNNER_TEMP/rank-$SHARD.csv" "$WORKERS"
+      - uses: actions/upload-artifact@v7
         with:
           name: shard-${{ matrix.shard }}
-          path: |
-            ${{ runner.temp }}/rank-${{ matrix.shard }}.csv
-            ${{ runner.temp }}/clean-${{ matrix.shard }}.csv
+          path: ${{ runner.temp }}/rank-${{ matrix.shard }}.csv
           retention-days: 1
-          if-no-files-found: ignore
+          if-no-files-found: error
+          overwrite: true
 
   merge:
+    needs: [prepare, sweep]
     permissions:
       contents: write
-    needs: sweep
-    if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-
-      - name: Download shard results
-        continue-on-error: true
-        uses: actions/download-artifact@v8
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+          path: state
+      - uses: actions/download-artifact@v8
+        with:
+          name: sweep-input
+          path: ${{ runner.temp }}/input
+      - uses: actions/download-artifact@v8
         with:
           pattern: shard-*
           merge-multiple: true
           path: ${{ runner.temp }}/shards
-
-      - name: Merge incremental results
-        run: python3 merge_incremental.py "$RUNNER_TEMP/shards" rank.csv rank/rank-latest.csv
-
-      - name: Commit incremental ranking
+      - name: Validate and apply incremental results
+        env:
+          OBSERVED_AT: ${{ needs.prepare.outputs.observed-at }}
         run: |
+          python3 merge_incremental.py "$RUNNER_TEMP/shards" "$RUNNER_TEMP/rank.csv" state/rank/rank-latest.csv \
+            --input "$RUNNER_TEMP/input/candidates.txt" --candidates state/candidates.txt --shards "$SHARDS" \
+            --observed-at "$OBSERVED_AT"
+      - name: Publish verified incremental ranking
+        working-directory: state
+        run: |
+          if [ ! -f "$RUNNER_TEMP/rank.csv" ]; then
+            exit 0
+          fi
           git config user.name "turnrank-bot"
           git config user.email "actions@localhost"
-          git add rank/rank-latest.csv
-          git commit -m "incremental rank update $(date -u '+%F %H:%M') UTC" || echo "nothing to commit"
-          git push
+          git add -- rank/rank-latest.csv rank/rank-latest-status.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "incremental rank update $(date -u '+%F %H:%M') UTC"
+          if ! git push origin "HEAD:$GITHUB_REF"; then
+            echo '::error::Ranking was not published. Check branch permissions and retry if the branch advanced.'
+            exit 1
+          fi

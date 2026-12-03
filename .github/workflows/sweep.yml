@@ -3,24 +3,51 @@ name: turnrank-sweep
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "17 21 * * *"   # 每天 UTC 21:17 = 北京 05:17（避开整点，减少 schedule 排队延迟）
+    - cron: "17 21 * * *"   # UTC 21:17 = 北京 05:17
 
 permissions:
   contents: read
 
-# 同一时间只跑一轮，避免两次运行同时改 candidates/rank 并互相 push 冲突
 concurrency:
   group: turnrank-sweep
-  cancel-in-progress: false
+  queue: max
 
 env:
-  SHARDS: 16   # 必须和 matrix.shard 的个数一致
-  WORKERS: 16  # 每片的并发 worker 数
+  SHARDS: 16
+  WORKERS: 16
 
 jobs:
-  sweep:
+  prepare:
+    if: github.ref_type == 'branch'
     runs-on: ubuntu-latest
-    timeout-minutes: 360   # 6h，GitHub 上限；正常情况下 1-2 分钟就跑完
+    timeout-minutes: 10
+    outputs:
+      observed-at: ${{ steps.snapshot.outputs.observed-at }}
+      observed-day: ${{ steps.snapshot.outputs.observed-day }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+          persist-credentials: false
+      - name: Capture candidate snapshot
+        id: snapshot
+        run: |
+          cp -- candidates.txt "$RUNNER_TEMP/candidates.txt"
+          observed_at=$(date -u +'%Y-%m-%dT%H:%M:%SZ')
+          echo "observed-at=$observed_at" >> "$GITHUB_OUTPUT"
+          echo "observed-day=$(TZ=Asia/Shanghai date -d "$observed_at" +%F)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: sweep-input
+          path: ${{ runner.temp }}/candidates.txt
+          retention-days: 1
+          if-no-files-found: error
+          overwrite: true
+
+  sweep:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       matrix:
@@ -29,86 +56,93 @@ jobs:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
-
       - uses: actions/setup-go@v7
         with:
-          go-version: "stable"
-          cache: false   # 无 go.sum，setup-go 的模块缓存只会产生 "Restore cache failed" 警告
-
+          go-version: stable
+          cache: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: sweep-input
+          path: ${{ runner.temp }}/input
       - name: Build turnbridge
         run: go build -o turnbridge .
-
-      - name: Shard candidates
-        run: python3 shard_candidates.py "${{ matrix.shard }}" "$SHARDS" candidates.txt "$RUNNER_TEMP/cands.txt"
-
-      - name: Sweep relays
+      - name: Sweep shard
+        env:
+          SHARD: ${{ matrix.shard }}
         run: |
-          if [ ! -s "$RUNNER_TEMP/cands.txt" ]; then
-            echo "shard empty, skip"
-            exit 0
-          fi
-          bash sweep.sh "$RUNNER_TEMP/cands.txt" "$RUNNER_TEMP/rank-${{ matrix.shard }}.csv" "$WORKERS" "$RUNNER_TEMP/clean-${{ matrix.shard }}.csv"
-
-      - name: Upload shard result
-        if: always()
-        uses: actions/upload-artifact@v7
+          python3 shard_candidates.py "$SHARD" "$SHARDS" "$RUNNER_TEMP/input/candidates.txt" "$RUNNER_TEMP/cands.txt"
+          bash sweep.sh "$RUNNER_TEMP/cands.txt" "$RUNNER_TEMP/rank-$SHARD.csv" "$WORKERS"
+      - uses: actions/upload-artifact@v7
         with:
           name: shard-${{ matrix.shard }}
-          path: |
-            ${{ runner.temp }}/rank-${{ matrix.shard }}.csv
-            ${{ runner.temp }}/clean-${{ matrix.shard }}.csv
+          path: ${{ runner.temp }}/rank-${{ matrix.shard }}.csv
           retention-days: 1
-          if-no-files-found: ignore
+          if-no-files-found: error
+          overwrite: true
 
   merge:
+    needs: [prepare, sweep]
     permissions:
       contents: write
-    needs: sweep
-    if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-
-      - name: Download shard results
-        continue-on-error: true
-        uses: actions/download-artifact@v8
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref }}
+          path: state
+      - uses: actions/download-artifact@v8
+        with:
+          name: sweep-input
+          path: ${{ runner.temp }}/input
+      - uses: actions/download-artifact@v8
         with:
           pattern: shard-*
           merge-multiple: true
           path: ${{ runner.temp }}/shards
-
-      - name: Merge shards
-        run: python3 merge_shards.py "$RUNNER_TEMP/shards" rank.csv rank/rank-latest.csv
-
-      - name: Prune relays (dead/CN immediately; others after 3 days)
-        if: always()
-        run: python3 prune_state.py candidates.txt rank.csv
-
+      - name: Validate shards and prepare ranking
+        env:
+          OBSERVED_AT: ${{ needs.prepare.outputs.observed-at }}
+          OBSERVED_DAY: ${{ needs.prepare.outputs.observed-day }}
+        run: |
+          if ! cmp -s "$RUNNER_TEMP/input/candidates.txt" state/candidates.txt; then
+            echo '::error::Candidate inventory changed during the sweep. Run a new full sweep.'
+            exit 1
+          fi
+          python3 merge_shards.py "$RUNNER_TEMP/shards" "$RUNNER_TEMP/rank.csv" state/rank/rank-latest.csv \
+            --candidates "$RUNNER_TEMP/input/candidates.txt" --shards "$SHARDS" --observed-at "$OBSERVED_AT"
+          python3 prune_state.py state/candidates.txt "$RUNNER_TEMP/rank.csv" state/failed_days.json pruned_today.txt \
+            --date "$OBSERVED_DAY" --run-id "$GITHUB_RUN_ID"
       - name: Upload ranking artifact
-        if: always()
         uses: actions/upload-artifact@v7
         with:
           name: rank
-          path: rank.csv
+          path: ${{ runner.temp }}/rank.csv
           retention-days: 1
-          if-no-files-found: ignore
-
-      - name: Commit ranking to repo
+          if-no-files-found: error
+          overwrite: true
+      - name: Publish verified ranking
+        working-directory: state
         run: |
           git config user.name "turnrank-bot"
           git config user.email "actions@localhost"
-          mkdir -p rank
-          git add -A
-          git commit -m "rank update $(date -u '+%F %H:%M') UTC" || echo "nothing to commit"
-          git push
-
+          git add -- candidates.txt failed_days.json rank/rank-latest.csv rank/rank-latest-status.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "rank update $(date -u '+%F %H:%M') UTC"
+          if ! git push origin "HEAD:$GITHUB_REF"; then
+            echo '::error::Ranking was not published. Check branch permissions and run a new full sweep if the branch advanced.'
+            exit 1
+          fi
       - name: Email top 5
-        if: always()
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
-        run: python3 mail_top5.py rank.csv
+        run: python3 mail_top5.py "$RUNNER_TEMP/rank.csv"

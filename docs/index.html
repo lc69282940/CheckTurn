@@ -73,6 +73,7 @@
       只含 <b>判定=正常且带宽&gt;0</b> 的中继，按带宽排序。数据来自
       <a href="https://github.com/lc69282940/CheckTurn/blob/main/rank/rank-latest.csv">rank/rank-latest.csv</a>
       （raw 缓存约 5 分钟）· <a href="https://github.com/lc69282940/CheckTurn">仓库</a>
+      <span id="observed-at"></span>
     </p>
   </header>
 
@@ -302,7 +303,7 @@
   function fmtBW(cell) {
     var v = cell.getValue();
     if (v === null || v === undefined) return "";
-    return el("span", "num-strong", v.toFixed(2));
+    return el("span", "num-strong", v < 0.01 ? v.toPrecision(3) : v.toFixed(2));
   }
 
   function fmtRisk(cell) {
@@ -341,20 +342,21 @@
     btn.type = "button";
     btn.addEventListener("click", function () {
       var text = cell.getRow().getData()["中继"] || "";
-      function done() {
-        btn.textContent = "已复制";
+      function feedback(copied) {
+        btn.textContent = copied ? "已复制" : "复制失败";
         setTimeout(function () { btn.textContent = "复制"; }, 1200);
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done, done);
+        navigator.clipboard.writeText(text).then(function () { feedback(true); }, function () { feedback(false); });
       } else {
         var ta = document.createElement("textarea");
         ta.value = text;
         document.body.appendChild(ta);
         ta.select();
-        try { document.execCommand("copy"); } catch (e) {}
+        var copied = false;
+        try { copied = document.execCommand("copy"); } catch (e) {}
         ta.remove();
-        done();
+        feedback(copied);
       }
     });
     return btn;
@@ -365,7 +367,7 @@
     { title: "出口IP", field: "出口IP", minWidth: 135, headerFilter: "input" },
     { title: "延迟s", field: "延迟秒", minWidth: 85, sorter: "number", headerFilter: "input", hozAlign: "right", formatter: fmtDelay },
     { title: "并发", field: "并发", minWidth: 70, sorter: "number", headerFilter: "input", hozAlign: "right" },
-    { title: "带宽MB/s", field: "带宽MB/s", minWidth: 100, sorter: "number", headerFilter: "input", hozAlign: "right", formatter: fmtBW },
+    { title: "带宽 MiB/s", field: "带宽MB/s", minWidth: 100, sorter: "number", headerFilter: "input", hozAlign: "right", formatter: fmtBW },
     { title: "风控值", field: "风控值", minWidth: 85, sorter: "number", headerFilter: "input", hozAlign: "right", formatter: fmtRisk },
     { title: "纯净度", field: "纯净度", minWidth: 85, headerFilter: makeSelect(["纯净", "中性", "风险", "未取到"]), formatter: fmtPurity },
     { title: "家宽", field: "是否家宽", minWidth: 70, headerFilter: makeSelect(["是", "否", "未取到"]), formatter: fmtResi },
@@ -416,6 +418,22 @@
     table.setSort([{ column: "带宽MB/s", dir: "desc" }]);
   });
 
+  function parseRanking(text) {
+    var parsed = Papa.parse(text, { delimiter: ",", header: true, skipEmptyLines: true });
+    var requiredFields = ["中继", "判定"].concat(NUMERIC);
+    var fields = parsed.meta.fields || [];
+    if (parsed.errors.length || requiredFields.some(function (key) { return fields.indexOf(key) < 0; })) {
+      throw new Error("榜单格式异常");
+    }
+    return parsed.data.map(function (row) {
+      NUMERIC.forEach(function (key) { row[key] = num(row[key]); });
+      if (!row["中继"] || row["判定"] !== "正常" || !(row["带宽MB/s"] > 0)) {
+        throw new Error("榜单中有无效记录");
+      }
+      return row;
+    });
+  }
+
   function fetchCsv(i) {
     if (i >= CSV_SOURCES.length) return Promise.reject(new Error("所有数据源都不可用"));
     return fetch(CSV_SOURCES[i], { cache: "no-cache" })
@@ -424,23 +442,35 @@
         return r.text();
       })
       .then(function (text) {
-        if (text.indexOf("中继") === -1 || text.length < 50) throw new Error("内容异常");
-        return text;
+        text = text.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+        return { rows: parseRanking(text), csv: text };
       })
       .catch(function () { return fetchCsv(i + 1); });
   }
 
-  fetchCsv(0).then(function (text) {
-    text = text.replace(/^\uFEFF/, "");
-    var parsed = Papa.parse(text, { header: true, skipEmptyLines: true });
-    var rows = [];
-    parsed.data.forEach(function (r) {
-      if (!r || !r["中继"]) return;
-      NUMERIC.forEach(function (k) { r[k] = num(r[k]); });
-      rows.push(r);
-    });
-    allRows = rows;
-    table.setData(rows);
+  function showObservationTime(csv) {
+    if (!window.crypto || !window.crypto.subtle) return;
+    var state = fetch("https://raw.githubusercontent.com/lc69282940/CheckTurn/main/rank/rank-latest-status.json", { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; });
+    var digest = window.crypto.subtle.digest("SHA-256", new TextEncoder().encode(csv))
+      .then(function (bytes) {
+        return Array.from(new Uint8Array(bytes), function (byte) { return byte.toString(16).padStart(2, "0"); }).join("");
+      });
+    Promise.all([state, digest]).then(function (results) {
+      var snapshot = results[0];
+      if (!snapshot || snapshot.csv_sha256 !== results[1]) return;
+      var date = new Date(snapshot.updated_at);
+      if (!isNaN(date.getTime())) {
+        document.getElementById("observed-at").textContent = " · 观测轮次 " + date.toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false }) + "（北京时间）";
+      }
+    }).catch(function () {});
+  }
+
+  fetchCsv(0).then(function (snapshot) {
+    allRows = snapshot.rows;
+    showObservationTime(snapshot.csv);
+    return table.setData(allRows);
+  }).then(function () {
     // 国家下拉的选项来自数据，数据到位后重建一次
     var countryCol = table.getColumn("国家");
     if (countryCol) countryCol.reloadHeaderFilter();

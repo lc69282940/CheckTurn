@@ -1,37 +1,33 @@
 # CheckTurn — TURN 中继海选
-## TURN批量探测及下载网址
-https://sock.chengnice.dpdns.org
 
-结果可自行下载，并会自动同步到本项目的[candidates.txt](/candidates.txt)进行每日海选存活测试
-## 海选名单
-[rank-latest.csv](https://lc69282940.github.io/CheckTurn/)为海选结果，**只收录判定=正常且带宽>0 的中继**（不通/需要账密/Google不通/大陆判定一律不入表），按带宽降序，同一中继重复候选只保留带宽最高一行。完整全量数据（含淘汰行）见 Actions 产物 rank.csv。
+[批量探测及下载](https://sock.chengnice.dpdns.org)的结果由同步服务写入 `candidates.txt`，供每天 05:17（北京时间）的全量任务复测。
 
-## 注意
-**结果使用探针快速测试得出，实际延迟与带宽与本地视角不同，带宽显示0.1M可能也有几M，——带宽、存活、纯净度、延迟仅做横向参考**。
+[榜单](https://lc69282940.github.io/CheckTurn/)只显示当前观测为「正常」且带宽大于零的记录，按带宽降序排列。全量任务的 `rank.csv` 产物包含本轮所有观测结果，含失败和缺测。探针从 GitHub Actions 测量，延迟和带宽仅供该运行环境下横向参考。
 
-## candidates.txt 格式
+## 候选格式
 
-```
-turn://1.2.3.4:3478                  # 无密码
-turn://user:pass@1.2.3.4:3478        # 带账号密码
-1.2.3.4:3478                         # 裸地址也认
-1.2.3.4:3478|user|pass
+```text
+turn://relay.example:3478
+turn://user:pass@relay.example:3478
+relay.example:3478
+relay.example:3478|user|pass
+relay.example:3478|user:pass
 ```
 
-## rank.csv 列说明（纯净度看这些）
+每行填写一个 IPv4 或主机名和端口。`#` 后可以写注释。多个等价写法归一后只测一次。维护的公开候选 URI 沿用原有字段。
 
-| 列 | 含义 | 判定 |
-|---|---|---|
-| exit_ip | 通过中继看到的出口 IP | DEAD/AUTH_REQUIRED/UNREACHABLE = 淘汰 |
-| latency_s | 出口请求延迟 | 越低越好 |
-| google204 | Google 可达性 | 204 = 通 |
-| google_redirect | google.com 跳转 | **CN_REDIRECT = 被判中国大陆（淘汰）** |
-| gemini_code / gemini_blocked | Gemini 探测 | 200 + no = Gemini 可用 |
-| burst_ok | 2 并发突发成功数 | 2 = 能扛并发 |
-| 带宽MB/s | 带宽 MB/s（由测速 B/s 换算） | 越大越好，0 淘汰 |
-| country / state / city / isp / as | 归属地 | country 必须在 Gemini 支持区（US/BR/JP…），CN/HK/MO/RU 淘汰；state 来自 ip-api regionName，如 California |
-| proxy_flag / hosting_flag | ip-api 风控标记 | true = 机房/代理段，纯净度扣分项 |
-| verdict | 综合判定 | **正常 = Google 通 + 无大陆跳转**；跳转异常 = Google 200 但跳转异常 |
+## 结果与更新规则
 
-**选型规则**：verdict=正常 里面，按带宽 MB/s 排序，country 支持区，代理标记=false 优先。
+| 字段 | 含义 |
+|---|---|
+| 出口IP、延迟秒 | 验证后的出口 IP 和取得 IP 的请求耗时 |
+| Google状态码、Google跳转 | Google 首页的 HTTP 状态和跳转去向。`google.com.hk` 跳转记为「大陆判定」 |
+| 并发 | 两次同时发起的请求中返回 204 的次数 |
+| 带宽MB/s | 为兼容保留原 CSV 列名，数值单位是 MiB/s。只记录成功下载完整 500,000 字节的样本 |
+| 风控值、纯净度、是否家宽、是否原生 | IPPure 提供的观测。指标缺失时显示「未取到」 |
+| 国家、城市、州、运营商、AS、代理标记、机房标记 | 可选的出口归属数据 |
+| 判定 | 「正常」要求 Google 首页返回 200、无跳转且取得有效带宽样本。「缺测」表示没有足够信息作判定 |
 
+全量任务核验每个分片都覆盖相应候选后才发布。候选只有在连续三个北京时间日期均观测到不合格时才移除，缺测与未运行的日期不会推进计数。旧版没有日期的失败计数在首次迁移时从零开始。
+
+增量事件 `incremental-sweep` 接收 `client_payload.candidates`，格式为候选字符串数组或多行文本。复测未通过的记录会离开榜单，工作流另外记录最近观测和最近成功时间。仅经增量进入的记录在下次发布时检查是否超过 48 小时，写入 `candidates.txt` 的候选参加日扫。

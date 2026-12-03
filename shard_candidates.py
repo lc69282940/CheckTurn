@@ -1,52 +1,46 @@
 #!/usr/bin/env python3
-"""shard_candidates.py — 把 candidates.txt 均分成 N 份，供 Actions matrix 并行海选。
+"""Partition normalized CheckTurn candidates across matrix jobs."""
 
-同一个中继的重复/不同写法（turn://、裸地址、user|pass）会归一化后分到同一片，
-这样每片内部 sweep.sh 的去重仍然有效。
+import argparse
+from collections.abc import Iterable
+from pathlib import Path
 
-用法: python3 shard_candidates.py INDEX TOTAL [candidates.txt] [out.txt]
-"""
-import sys
-
-
-def norm(line):
-    """与 sweep.sh 的归一化逻辑保持一致。"""
-    line = line.split("#", 1)[0].strip()
-    if not line:
-        return None
-    if line.startswith("turn://"):
-        return line
-    if "|" in line:
-        hp, up = line.split("|", 1)
-        u, _, p = up.partition(":")
-        return f"turn://{u}:{p}@{hp}"
-    return f"turn://{line}"
+from candidates import Candidate, read_candidates
 
 
-def main():
-    idx, total = int(sys.argv[1]), int(sys.argv[2])
-    src = sys.argv[3] if len(sys.argv) > 3 else "candidates.txt"
-    out = sys.argv[4] if len(sys.argv) > 4 else "/tmp/cands.txt"
-
-    groups = {}
-    for line in open(src, encoding="utf-8"):
-        n = norm(line)
-        if n is None:
+def partition_candidates(candidates: Iterable[Candidate], total: int) -> list[list[Candidate]]:
+    """Return a fixed number of balanced shards, in stable first-seen order."""
+    if total < 1:
+        raise ValueError("分片数量必须为正整数")
+    buckets: list[list[Candidate]] = [[] for _ in range(total)]
+    seen: set[str] = set()
+    for candidate in candidates:
+        if candidate.uri in seen:
             continue
-        groups.setdefault(n, []).append(line if line.endswith("\n") else line + "\n")
+        buckets[len(seen) % total].append(candidate)
+        seen.add(candidate.uri)
+    return buckets
 
-    # 贪心装到当前最空的一片：行数均衡，重复项整组落同一片
-    buckets = [[] for _ in range(total)]
-    loads = [0] * total
-    for lines in sorted(groups.values(), key=len, reverse=True):
-        i = min(range(total), key=loads.__getitem__)
-        buckets[i].extend(lines)
-        loads[i] += len(lines)
 
-    with open(out, "w", encoding="utf-8", newline="") as f:
-        f.writelines(buckets[idx])
-    print(f"shard {idx + 1}/{total}: {loads[idx]} candidates")
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("index", type=int, help="要输出的分片编号（从 0 开始）")
+    parser.add_argument("total", type=int, help="分片数量")
+    parser.add_argument("src", nargs="?", type=Path, default=Path("candidates.txt"))
+    parser.add_argument("out", nargs="?", type=Path, default=Path("/tmp/cands.txt"))
+    args = parser.parse_args(argv)
+    if not 0 <= args.index < args.total:
+        parser.error("分片编号须在 0 到 total-1 之间")
+    try:
+        shards = partition_candidates(read_candidates(args.src), args.total)
+        shard = shards[args.index]
+        with args.out.open("w", encoding="utf-8", newline="\n") as handle:
+            handle.writelines(f"{candidate.uri}\n" for candidate in shard)
+    except (OSError, ValueError) as exc:
+        parser.exit(1, f"分片失败：{exc}\n")
+    print(f"shard {args.index + 1}/{args.total}: {len(shard)} candidates")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
