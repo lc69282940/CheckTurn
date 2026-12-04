@@ -5,10 +5,12 @@ import json
 from pathlib import Path
 
 from candidates import parse_candidate, read_candidates
-from rank_data import UNKNOWN, VERDICTS, clean_rows, is_qualified, read_rows, write_json, write_rows
+from rank_data import (UNKNOWN, VERDICTS, clean_rows, fill_purity, is_qualified,
+                       purity_values, read_rows, valid_ip, write_json, write_rows)
 from shard_candidates import partition_candidates
 
 INCREMENTAL_LIFETIME = timedelta(hours=48)
+PURITY_MAX_AGE = timedelta(hours=48)
 
 
 def collect_shards(directory, candidates, count):
@@ -87,6 +89,49 @@ def previous_board(path):
     return board
 
 
+def backfill_purity(rows, previous, previous_observations, now):
+    """Share IPPure measurements by exit IP, keeping the age of reused fields."""
+    by_ip = {}
+
+    def remember(address, field, value, observed_at):
+        fields = by_ip.setdefault(address, {})
+        old = fields.get(field)
+        if old is None or old[0] < observed_at:
+            fields[field] = observed_at, value
+
+    for row in previous:
+        address = valid_ip(row[1])
+        observation = previous_observations.get(relay_id(row[0]), {})
+        last_success = observation.get("last_success_at")
+        if not address or not last_success:
+            continue
+        last_success_at = parse_timestamp(last_success)
+        field_times = observation.get("purity_observed_at", {})
+        for field, value in purity_values(row).items():
+            try:
+                observed_at = parse_timestamp(field_times.get(field, last_success))
+            except (AttributeError, ValueError):
+                continue
+            if now - PURITY_MAX_AGE < observed_at <= last_success_at <= now:
+                remember(address, field, value, observed_at)
+
+    for row in rows:
+        if address := valid_ip(row[1]):
+            for field, value in purity_values(row).items():
+                remember(address, field, value, now)
+
+    reused = {}
+    for row in rows:
+        if not is_qualified(row):
+            continue
+        samples = by_ip.get(valid_ip(row[1]), {})
+        filled = fill_purity(row, {field: value for field, (_, value) in samples.items()})
+        times = {field: timestamp(samples[field][0]) for field in filled if samples[field][0] < now}
+        if times:
+            reused[relay_id(row[0])] = times
+    return reused
+
+
 def update_board(rows, board, observations, inventory_ids, now):
     """Rank current successes and keep only fresh results from increment-only candidates."""
     board = board.copy()
@@ -134,7 +179,11 @@ def publish(directory, rank_path, clean_path, source, inventory, count, *, full,
     if updated_at is not None and now <= updated_at:
         raise ValueError("observation time is not newer than the last publication")
     inventory_ids = {candidate.uri for candidate in read_candidates(inventory)}
-    board, observations = update_board(rows, previous_board(clean_path), observations, inventory_ids, now)
+    previous = previous_board(clean_path)
+    reused = backfill_purity(rows, previous.values(), observations, now)
+    board, observations = update_board(rows, previous, observations, inventory_ids, now)
+    for ident, times in reused.items():
+        observations[ident]["purity_observed_at"] = times
     write_rows(rank_path, rows)
     write_rows(clean_path, board)
     write_json(status_path(clean_path), {

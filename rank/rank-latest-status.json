@@ -1,5 +1,5 @@
 {
-  "csv_sha256": "9191aa20d0742196f3cd12734d07630de5c43102d54ef675741374f5b1a8f6f1",
+  "csv_sha256": "0694674abab9ff386939d94875afeae219691f23b1bc3d95a7ba22407fd9643f",
   "observations": {
     "0050ca495f90f74a5bd8321b46089307db134f9b8b34747a4bc9ec5d5d09a033": {
       "checked_at": "2026-12-03T21:00:33Z",
@@ -112,6 +112,11 @@
     "050c83eba1b1c14e3d2072a423fff69c6189b6c739968c5c183c6034cc5ed77a": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -370,6 +375,11 @@
     "101784ce6eba16e5ce3f9ffbfe38ffc1bb943ed3d9c3c5c1cb279d646e8594d6": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -496,6 +506,11 @@
     "167cccffe2ee5ee218640ef17389d7fcef999b3e42ccca536831d8d97b670454": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -514,6 +529,11 @@
     "1721c2696820db375d58e9c1f0ec379fc7fa205e18d976fe8c8593844e30ec4a": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -592,6 +612,11 @@
     "19b62342b93da785effca64b9a98746ce7412f106059b169ce457b5f9d6aa8b6": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -724,6 +749,11 @@
     "1d3382e5208fd63885bee68f34dae6e9a12e5f3ab6ce3ef75bb88a4384023175": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -736,6 +766,11 @@
     "1d82e85c11a40afac8009e3b737e19e90a49d78f02ab0754230d581d6746d530": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -868,6 +903,11 @@
     "23539a02ee6cbae59baeb7fc687f132424a63eb002701618e4f1c1d324fdce4f": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -1084,6 +1124,11 @@
     "2bbaffcc92dc3b721f349c7df7ecf6572bf45d9d13b1c1a98f3917f92dd0a086": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -1240,6 +1285,11 @@
     "2f9abaff02b9d7ec63e113dffbd7c494fd6729e50536454662bea56cdd961aed": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -1468,6 +1518,11 @@
     "3a8699c9999d940dfa4887e5dc9aa1d687e76b074f7011be0a9f3011eccaf38d": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -1666,6 +1721,11 @@
     "42f1ce071cce5cd07d89bec94d4524b7bb1d5f9b1047b4f3b716ec3bb3c226a0": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -1702,6 +1762,11 @@
     "45bd3d6bfd5f4c855105a66c132ac9546c449b0f14c1c7298b8f90dd13252354": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -1816,6 +1881,11 @@
     "4b1c78765adb4e73fae087a624e3312c7b1a328dad92d78af17915eaf9d9efef": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -2158,6 +2228,11 @@
     "58bda5d874c0237b2a720d12b4442fbbaedad7575551d5037d6cc5fda35bf71e": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -2404,6 +2479,11 @@
     "6151e684d3897f029467941b9362a3b6336ecb9a78feaa22901c0740e9ce6e16": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -2452,6 +2532,11 @@
     "628cbe784135b5d4393fb8bca62205dc7c5677c05542927eaa6f3ddeb2983424": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -2482,12 +2567,22 @@
     "63027413cb09602767438a6bed4b2e384e33156e59ac4b65770ce8b24edd8358": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
     "630288117765b2aeadb6d5b5daa525b998c34f6070cad972454fd09b722e831f": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -2548,6 +2643,11 @@
     "652c4117c95240386c1a5b84f1519b0510966b4aa7166188ddc1c8def9f552ac": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -2788,6 +2888,11 @@
     "6b1867c3a961551b303c64062311dc6cbaaabb8d87b59a9e4064d15a3c81ff10": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -2890,6 +2995,11 @@
     "6f9afeb83a78e5a2471762bfb75d8142f300972a7a3896813282bf1d8f19a9a6": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -2908,6 +3018,11 @@
     "70842285497888c5924b8f2ef9b520c30e5f1d5c73adbf40addb1ea38f17f064": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -3124,6 +3239,11 @@
     "79dcf8376c7734fdeae7b623c52538e054b999676c35743de058cc0da742d3e5": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -3160,6 +3280,11 @@
     "7b64eb1967c1a02c2e2148b9719de98f50c53596765af549b440f2096ef980ab": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -3190,6 +3315,11 @@
     "7c5d75777b2db9931c7af685d6a15d1b06020d5c4bae02d6277b175591b5b1f2": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -3214,6 +3344,11 @@
     "7dc7e6243a90e0ba267f0050f664590f345c1dd2fdfa7fcd5d786a5131a28a7e": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -3232,6 +3367,11 @@
     "7e02bc86a9f5c804a2b722aab5b8a5c87f959b157cf523299013d1b2a25b3ec5": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -3310,6 +3450,11 @@
     "80c3263b6824ad519bca368e71b8fb022dfeae79eb96c49f0f788144e46ed681": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -3388,6 +3533,11 @@
     "83fd62cb562e8b5d372174d06bec7079effa548bad5b6d969a634fdaf6d66d58": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4030,6 +4180,11 @@
     "9d40a24615f04180647eda06fe61807c47a1e71108c2f31afc303afe7969ec2a": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4168,6 +4323,11 @@
     "a3159e7db8296e1fc9cfe1c0d4601b28c3a2a189db9561395bf51cdd43bfba8e": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4186,18 +4346,33 @@
     "a3f60e9194f5f56bd7290bc9faf2c6301a99d62e9f6c2f7a042d3f6ceb19684e": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
     "a452bde6318d3d34dffb8b4980205e9e78398a8b34e1a76202ae341ab52c8a21": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
     "a4b9aa0f7ba3dd31a0d1584dc1858c9d854731efbe1bdd8fb8a0ba4ebcea1b64": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4318,6 +4493,11 @@
     "a85df053f0ed0ef1368b60342e023b005f800b38efb23d982f6191f514bdab05": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4486,12 +4666,22 @@
     "aefc0c4e7daff7e398ac5b4f47c9ff17455b507ace8662fabe6f9a927be54f3a": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
     "af16e892da23405c6bb64d80f51a364a4887e5c52d86c5b4ed0b4ffaca02dff8": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4552,12 +4742,22 @@
     "b0d79de15450ea98bb5009fd12fe44a9cee05a2b2381ac5fbd8f0fd3dc82ef22": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
     "b0e577e16703d65532ab3db9b2c96e9f9bbe06628772ebc43a800903a048c2be": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4834,6 +5034,11 @@
     "bdbee01669374839aaff5a137fa74785716d44b208e7516d974a51f05884d1a5": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4858,6 +5063,11 @@
     "be881a8e91fbdde58315c867f068832f5bff3e84e4537b5c95cbe829fd5da841": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5284,6 +5494,11 @@
     "d042c435ab0353858686737e1af97aadf429623f2f0bcc6249f3efe63bb1b7ba": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5566,6 +5781,11 @@
     "d9c594f15078e2629e186a9b5bf5052792b5e887701a92c7844c18c71e8fca50": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5578,6 +5798,11 @@
     "d9e838541033165d58a91184bcbb50a21c59c4b59bed0da8b944849579da7a9b": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5656,6 +5881,11 @@
     "dc284c62204e216b544337a8d92f32449041639d6b95120c9b6dcc1b70fc341e": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5716,6 +5946,11 @@
     "ddf02205a6ae65ad17d1653ef9344318580beb661978e8886ea747490be8eea7": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5764,6 +5999,11 @@
     "e03134a692b6994226839ec92bf2fd4fa883e0c83a9d363786c5808bc723cb3d": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5872,6 +6112,11 @@
     "e4b4e3c85dae73a82ac1681587ec858240d57a8b48b556bb64ddb452f3e1b3af": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5890,6 +6135,11 @@
     "e54b39982203199f44d61767f922a8b28a685bff6dfc7c12c2e1e36d6c57bb03": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5932,6 +6182,11 @@
     "e6235ff1baf2f0468f7453f82334bb6bd8e3fa2fe9d8d4451469921c918d7995": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5986,6 +6241,11 @@
     "e822ad54e810adc38a1083295e9db1db4203a5aedd13c65b2c2bc8f5ecd228cb": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6040,6 +6300,11 @@
     "e9b1cd947edb345563b7252d37d897fe1a4b2fad1d9449abebbee548f0c6005a": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6058,6 +6323,11 @@
     "eb53e9d30ade2a83cced114cd69e933c0ff1debef812b374ac3bfb0afe1108f4": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6106,6 +6376,11 @@
     "ecf1e28f6f343bbbf9c5309117e55a08be078b4974ad529684f1dd5f3c20983d": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6292,6 +6567,11 @@
     "f35091d3673d3bea52a699082042aba81a19bf4077177ae3eb4f732458e0c411": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6346,6 +6626,11 @@
     "f60e64ff01427d2d6522ef50ee27385cb76988a7a515ea53c509d776b713f3fd": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6430,6 +6715,11 @@
     "f7f33cc61b4e64e422f42948871855dad456040819465d3e22cc39d305dda0d9": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6454,6 +6744,11 @@
     "f96a954166528760440825fb014786da84dfe22fd270a5e671cd5d010f7c6531": {
       "checked_at": "2026-12-03T21:00:33Z",
       "last_success_at": "2026-12-03T21:00:33Z",
+      "purity_observed_at": {
+        "fraud_score": "2026-12-03T06:23:12Z",
+        "native": "2026-12-03T06:23:12Z",
+        "residential": "2026-12-03T06:23:12Z"
+      },
       "source": "inventory",
       "verdict": "正常"
     },

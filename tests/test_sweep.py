@@ -145,18 +145,28 @@ class ObservationTests(unittest.TestCase):
     @patch("sweep.time.sleep")
     @patch("sweep.curl_probe")
     def test_exit_validation_and_fallback(self, curl, sleep):
-        curl.side_effect = [response(body=b"not json"), response(body=b'{"ip": "invalid"}'),
-                            response(body=b"192.0.2.1\n")]
-        self.assertEqual(sweep._exit_ip(PROXY), ("192.0.2.1", Decimal("0.123"), {}))
+        address = "192.0.2.10"
+        curl.side_effect = [response(body=b"not json"), response(body=address.encode())]
+        self.assertEqual(sweep._exit_ip(PROXY), (address, Decimal("0.123"), {}, True))
         self.assertEqual([call.args[1] for call in curl.call_args_list],
-                         [sweep.IPPURE_URL, sweep.IPPURE_URL, sweep.IP_FALLBACK_URL])
-        curl.side_effect = [response(status=503, body=b'{"ip": "192.0.2.1"}'),
-                            response(body=b"[]"), response(status=403, body=b"192.0.2.1\n")]
-        self.assertEqual(sweep._exit_ip(PROXY), ("", None, {}))
+                         [sweep.IPPURE_URL, sweep.IP_FALLBACK_URL])
+        sleep.assert_not_called()
+
+        curl.reset_mock()
+        attributes = {"ip": address, "fraudScore": 12}
+        curl.side_effect = [response(status=503), response(status=403),
+                             response(body=json.dumps(attributes).encode())]
+        self.assertEqual(sweep._exit_ip(PROXY), (address, Decimal("0.123"), attributes, False))
+        self.assertEqual([call.args[1] for call in curl.call_args_list],
+                         [sweep.IPPURE_URL, sweep.IP_FALLBACK_URL, sweep.IPPURE_URL])
+        sleep.assert_called_once_with(1)
+
+        curl.side_effect = [response(body=b"[]"), None, response(body=b'{"ip": "invalid"}')]
+        self.assertEqual(sweep._exit_ip(PROXY), ("", None, {}, False))
 
     @patch("sweep.Bridge")
     @patch("sweep._precheck", return_value="")
-    @patch("sweep._exit_ip", return_value=("", None, {}))
+    @patch("sweep._exit_ip", return_value=("", None, {}, False))
     def test_missing_exit_is_not_an_auth_assumption(self, _, _precheck, bridge_type):
         bridge = bridge_type.return_value.__enter__.return_value
         bridge.proxy = PROXY
@@ -180,7 +190,7 @@ class ObservationTests(unittest.TestCase):
         self.assertGreater(Decimal(sweep._bandwidth(PROXY)), Decimal(0))
 
     @patch("sweep.curl_probe")
-    @patch("sweep._exit_ip", return_value=("192.0.2.10", Decimal("0.123"), {}))
+    @patch("sweep._exit_ip", return_value=("192.0.2.10", Decimal("0.123"), {}, True))
     def test_missing_speed_keeps_verified_exit_but_excludes_row(self, _exit_ip, curl):
         curl.side_effect = lambda _proxy, url, *_args: {
             sweep.GOOGLE_URL: response(), sweep.BURST_URL: response(status=204), sweep.SPEED_URL: None,
@@ -188,6 +198,41 @@ class ObservationTests(unittest.TestCase):
         row = [""] * len(HEADER)
         sweep._measure(PROXY, row)
         self.assertEqual((row[1], row[5], row[6], row[-1]), ("192.0.2.10", "2", "", "缺测"))
+
+    @patch("sweep.curl_probe")
+    def test_retry_missing_purity_after_speed_sample(self, curl):
+        address = "192.0.2.10"
+        initial = {"ip": address, "fraudScore": 0, "isResidential": False}
+        cases = [
+            (initial, {"ip": address, "fraudScore": 99, "isResidential": True,
+                       "isBroadcast": False}, ("0", "纯净", "否", "是"), 2),
+            (initial, {"ip": "192.0.2.11", "isBroadcast": False},
+             ("0", "纯净", "否", "未取到"), 2),
+            ({**initial, "isBroadcast": True}, None, ("0", "纯净", "否", "否"), 1),
+        ]
+        for first, second, expected, attempts in cases:
+            with self.subTest(second=second):
+                curl.reset_mock()
+                ippure_responses = iter((first, second))
+
+                def probe(_proxy, url, *_args, **_kwargs):
+                    if url == sweep.IPPURE_URL:
+                        return response(body=json.dumps(next(ippure_responses)).encode())
+                    if url == sweep.BURST_URL:
+                        return response(status=204)
+                    if url == sweep.SPEED_URL:
+                        return response(size=500000, speed=1)
+                    return response()
+
+                curl.side_effect = probe
+                row = [""] * len(HEADER)
+                sweep._measure(PROXY, row)
+                self.assertEqual(tuple(row[7:11]), expected)
+                self.assertEqual((row[1], row[-1]), (address, "正常"))
+                urls = [call.args[1] for call in curl.call_args_list]
+                self.assertEqual(urls.count(sweep.IPPURE_URL), attempts)
+                if attempts == 2:
+                    self.assertEqual(urls[-2:], [sweep.SPEED_URL, sweep.IPPURE_URL])
 
     def test_redirect_uses_the_actual_host(self):
         real = sweep._google_observation(response(status=302, redirect="https://www.google.com.hk/"))

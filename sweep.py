@@ -3,7 +3,6 @@
 import argparse
 import errno
 import http.client
-import ipaddress
 import json
 import os
 import re
@@ -22,7 +21,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from candidates import Candidate, read_candidates
-from rank_data import HEADER, UNKNOWN, clean_rows, write_rows
+from rank_data import (HEADER, PURITY_COLUMNS, UNKNOWN, clean_rows, fill_purity, purity_values,
+                       valid_ip, write_rows)
 
 
 IPPURE_URL = "https://my.ippure.com/v1/info"
@@ -168,40 +168,52 @@ def curl_probe(proxy, url, timeout, *, body_limit=None, options=()) -> CurlRespo
                         _decimal(data.get("size_download")), _decimal(data.get("speed_download")))
 
 
-def _valid_ip(value) -> str:
-    if not isinstance(value, str) or "%" in value:
-        return ""
-    try:
-        return str(ipaddress.ip_address(value.strip()))
-    except ValueError:
-        return ""
-
-
 def _yn(value, *, invert=False):
     if not isinstance(value, bool):
         return "未取到"
     return "是" if value != invert else "否"
 
 
+def _ippure_sample(proxy):
+    response = curl_probe(proxy, IPPURE_URL, 8, body_limit=65_536, options=IPPURE_HEADERS)
+    if response is not None and response.status == 200:
+        try:
+            payload = json.loads(response.body)
+        except (ValueError, UnicodeError, RecursionError):
+            payload = None
+        if isinstance(payload, dict) and (address := valid_ip(payload.get("ip"))):
+            return address, response.latency, payload
+    return "", None, {}
+
+
+def _ippure_fields(attributes):
+    values = {}
+    score = attributes.get("fraudScore")
+    if type(score) is int and 0 <= score <= 100:
+        values["fraud_score"] = str(score)
+    residential = attributes.get("isResidential")
+    if isinstance(residential, bool):
+        values["residential"] = _yn(residential)
+    broadcast = attributes.get("isBroadcast")
+    if isinstance(broadcast, bool):
+        values["native"] = _yn(broadcast, invert=True)
+    return values
+
+
 def _exit_ip(proxy):
-    for attempt in range(2):
-        response = curl_probe(proxy, IPPURE_URL, 8, body_limit=65_536, options=IPPURE_HEADERS)
-        if response is not None and response.status == 200:
-            try:
-                payload = json.loads(response.body)
-            except (ValueError, UnicodeError, RecursionError):
-                payload = None
-            if isinstance(payload, dict) and (address := _valid_ip(payload.get("ip"))):
-                return address, response.latency, payload
-        if attempt == 0:
-            time.sleep(1)
+    sample = _ippure_sample(proxy)
+    if sample[0]:
+        return (*sample, True)
 
     response = curl_probe(proxy, IP_FALLBACK_URL, 6, body_limit=4096)
     if response is not None and response.status == 200:
-        address = _valid_ip(response.body.decode("ascii", errors="replace"))
+        address = valid_ip(response.body.decode("ascii", errors="replace"))
         if address:
-            return address, response.latency, {}
-    return "", None, {}
+            return address, response.latency, {}, True
+
+    # Both sources failed to identify the exit. Use the second IPPure attempt now.
+    time.sleep(1)
+    return (*_ippure_sample(proxy), False)
 
 
 def _precheck(candidate: Candidate) -> str:
@@ -247,18 +259,14 @@ def _bandwidth(proxy) -> str:
 
 
 def _measure(proxy, row):
-    address, latency, attributes = _exit_ip(proxy)
+    address, latency, attributes, retry_available = _exit_ip(proxy)
     if not address:
         row[1] = row[-1] = "缺测"
         return
-    score = attributes.get("fraudScore")
-    score = score if type(score) is int and 0 <= score <= 100 else None
     row[1] = address
     row[2] = format(latency, ".6f") if latency is not None else ""
-    row[7] = str(score) if score is not None else "NA"
-    row[8] = ("未取到" if score is None else "纯净" if score <= 25 else "中性" if score <= 60 else "风险")
-    row[9] = _yn(attributes.get("isResidential"))
-    row[10] = _yn(attributes.get("isBroadcast"), invert=True)
+    row[7:11] = ["NA", "未取到", "未取到", "未取到"]
+    fill_purity(row, _ippure_fields(attributes))
     row[3], row[4], row[-1] = _google_observation(curl_probe(proxy, GOOGLE_URL, 8))
     if row[-1] != "正常":
         return
@@ -268,7 +276,13 @@ def _measure(proxy, row):
     row[5] = str(sum(response is not None and response.status == 204 for response in results))
     row[6] = _bandwidth(proxy)
     if not row[6]:
-        row[-1] = "缺测"
+        row[-1] = UNKNOWN
+        return
+
+    if retry_available and len(purity_values(row)) < len(PURITY_COLUMNS):
+        retry_address, _, retry_attributes = _ippure_sample(proxy)
+        if retry_address == address:
+            fill_purity(row, _ippure_fields(retry_attributes))
 
 
 def probe_candidate(candidate: Candidate) -> list[str]:
@@ -285,7 +299,7 @@ def probe_candidate(candidate: Candidate) -> list[str]:
 
 
 def enrich_geo(rows):
-    ips = sorted({row[1] for row in rows if ":" not in row[1] and _valid_ip(row[1])})
+    ips = sorted({row[1] for row in rows if ":" not in row[1] and valid_ip(row[1])})
     by_ip = {}
     for start in range(0, len(ips), 15):
         chunk = ips[start:start + 15]
@@ -302,7 +316,7 @@ def enrich_geo(rows):
             expected = set(chunk)
             for record in payload:
                 if (isinstance(record, dict) and record.get("status") == "success"
-                        and (query := _valid_ip(record.get("query"))) in expected):
+                        and (query := valid_ip(record.get("query"))) in expected):
                     by_ip[query] = record
         if start + 15 < len(ips):
             time.sleep(1.2)

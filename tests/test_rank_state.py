@@ -120,6 +120,36 @@ class PipelineTests(unittest.TestCase):
         self.assertEqual([row[0] for row in read_rows(self.latest)], [A, B])
         self.assertNotIn(relay_id(C), load_publication(self.latest)[0])
 
+    def test_purity_uses_the_same_exit_and_expires_from_original_sample(self):
+        first = result(A)
+        first[7:11] = ["0", "纯净", "否", "是"]
+        self.shard(0, [first])
+        self.shard(1, [result(B)])
+        self.publish()
+        self.assertEqual(read_rows(self.latest)[1][7:11], first[7:11])
+
+        second = result(A)
+        second[7:11] = ["NA", "未取到", "是", "未取到"]
+        different = result(B)
+        different[1] = "192.0.2.11"
+        self.shard(0, [second])
+        self.shard(1, [different])
+        next_round = START + timedelta(hours=24)
+        self.publish(next_round)
+        rows = read_rows(self.latest)
+        self.assertEqual(rows[0][7:11], ["0", "纯净", "是", "是"])
+        self.assertEqual(rows[1][7:11], ["", "", "", ""])
+        self.assertEqual(read_rows(self.rank)[0], rows[0])
+        latest, _ = load_publication(self.latest)
+        self.assertEqual(latest[relay_id(A)]["purity_observed_at"], {
+            "fraud_score": "2026-01-01T00:00:00Z", "native": "2026-01-01T00:00:00Z",
+        })
+
+        self.publish(START + timedelta(hours=48))
+        self.assertEqual(read_rows(self.latest)[0][7:11], second[7:11])
+        latest, _ = load_publication(self.latest)
+        self.assertNotIn("purity_observed_at", latest[relay_id(A)])
+
     def test_pruning_requires_three_consecutive_dates_and_ignores_inconclusive_rows(self):
         write_rows(self.rank, [result(A, "需要账密"), result(B)])
         self.failures.write_text(json.dumps({A: 2}), encoding="utf-8")

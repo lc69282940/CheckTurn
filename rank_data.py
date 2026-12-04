@@ -1,5 +1,6 @@
 """The shared CSV contract for sweep results and the published ranking."""
 import csv
+import ipaddress
 import json
 import math
 import os
@@ -14,6 +15,49 @@ HEADER = [
 LEGACY_HEADER = [field for field in HEADER if field != "州"]
 UNKNOWN = "缺测"
 VERDICTS = {"正常", "不通", "需要账密", "不可达", "大陆判定", "跳转异常", UNKNOWN}
+PURITY_COLUMNS = {"fraud_score": 7, "residential": 9, "native": 10}
+
+
+def valid_ip(value):
+    if not isinstance(value, str) or "%" in value:
+        return ""
+    try:
+        return str(ipaddress.ip_address(value.strip()))
+    except ValueError:
+        return ""
+
+
+def purity_label(score):
+    if score <= 25:
+        return "纯净"
+    if score <= 60:
+        return "中性"
+    return "风险"
+
+
+def purity_values(row):
+    values = {}
+    score = row[PURITY_COLUMNS["fraud_score"]]
+    if len(score) <= 3 and score.isascii() and score.isdecimal() and int(score) <= 100:
+        values["fraud_score"] = score
+    for field in ("residential", "native"):
+        value = row[PURITY_COLUMNS[field]]
+        if value in ("是", "否"):
+            values[field] = value
+    return values
+
+
+def fill_purity(row, values):
+    """Fill missing measurements and derive a missing label from the score."""
+    known = purity_values(row)
+    filled = set()
+    for field, column in PURITY_COLUMNS.items():
+        if field in values and field not in known:
+            row[column] = known[field] = values[field]
+            filled.add(field)
+    if row[8] in ("", "NA", "未取到", "-") and "fraud_score" in known:
+        row[8] = purity_label(int(known["fraud_score"]))
+    return filled
 
 
 def bandwidth(row):
