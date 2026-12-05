@@ -73,6 +73,12 @@
       "source": "inventory",
       "verdict": "正常"
     },
+    "032700afd2b31997358adf539884226c6730fd3fe273547708567d64726e48a5": {
+      "checked_at": "2026-12-05T05:40:27Z",
+      "last_success_at": null,
+      "source": "inventory",
+      "verdict": "缺测"
+    },
     "0338646646123be821f9e0bb160cffe627be93cb3fd73e28a8751a3366e267e7": {
       "checked_at": "2026-12-05T02:54:39Z",
       "last_success_at": "2026-12-05T02:54:39Z",
@@ -2112,6 +2118,12 @@
       "last_success_at": "2026-12-05T02:54:39Z",
       "source": "inventory",
       "verdict": "正常"
+    },
+    "5740dc74e208455aac7c6d3028c9d253e99eea5c942a87f7e4ac90960fda4a93": {
+      "checked_at": "2026-12-05T05:40:27Z",
+      "last_success_at": null,
+      "source": "inventory",
+      "verdict": "缺测"
     },
     "57504eefa10d40b7020fcf4c03b5b6b609e38eed16f98ddddb272f63ba1b5636": {
       "checked_at": "2026-12-05T02:54:39Z",
@@ -6572,6 +6584,6 @@
       "verdict": "正常"
     }
   },
-  "updated_at": "2026-12-05T02:54:39Z",
+  "updated_at": "2026-12-05T05:40:27Z",
   "version": 1
 }
