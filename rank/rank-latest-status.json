@@ -1,5 +1,5 @@
 {
-  "csv_sha256": "271927875fb93cc3c9616b606e81cf2ac617d22c6fe9037d2e068a569647f2b0",
+  "csv_sha256": "9f0728482679a0df5f7e77e918f34ddc276a5f8b95f71a8a282500fdcbfb5a88",
   "observations": {
     "0050ca495f90f74a5bd8321b46089307db134f9b8b34747a4bc9ec5d5d09a033": {
       "checked_at": "2026-12-05T02:54:39Z",
@@ -1626,6 +1626,12 @@
       "last_success_at": "2026-12-04T10:40:00Z",
       "source": "inventory",
       "verdict": "缺测"
+    },
+    "4090c3d74062f48f5cfcd5baeaa23c75f1d9f7e88c70c8ce1d12d6bbecbff70a": {
+      "checked_at": "2026-12-05T07:46:45Z",
+      "last_success_at": "2026-12-05T07:46:45Z",
+      "source": "inventory",
+      "verdict": "正常"
     },
     "410e8309e6a71e828d16cfeb29ba4e2dd279b1b82a3fe0f0fa0701d87c7c3c6a": {
       "checked_at": "2026-12-05T02:54:39Z",
@@ -3358,6 +3364,12 @@
     "814d68a310d82ae8ef5775dfa2ee0aa6d9592a52f205a5bc83184d028c876b16": {
       "checked_at": "2026-12-05T02:54:39Z",
       "last_success_at": "2026-12-05T02:54:39Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
+    "816a6b17c1ca6e59a68b9fc5b8470aaa614bd14f2efab91449d6f9b3eb6bbdb6": {
+      "checked_at": "2026-12-05T07:46:45Z",
+      "last_success_at": "2026-12-05T07:46:45Z",
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6590,6 +6602,6 @@
       "verdict": "正常"
     }
   },
-  "updated_at": "2026-12-05T07:42:57Z",
+  "updated_at": "2026-12-05T07:46:45Z",
   "version": 1
 }

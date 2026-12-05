@@ -374,6 +374,7 @@ turn://65.109.253.7:3478,65.109.253.7,0.994430,200,无,2,0.285002708435,39,中�
 turn://85.214.120.233:3478,85.214.120.233,0.932285,200,无,2,0.284896850586,41,中性,否,是,DE,Berlin,State of Berlin,Strato AG,AS6724 Strato GmbH,否,是,正常
 turn://62.238.122.128:3478,62.238.122.128,0.972480,200,无,2,0.284816741943,30,中性,否,否,FI,Helsinki,Uusimaa,DELTA Fiber Nederland,AS24940 Hetzner Online GmbH,否,是,正常
 turn://169.40.1.215:3478,169.40.1.215,0.978946,200,无,2,0.284795761108,57,中性,否,否,LV,Riga,Rīga,SIA VEESP,AS42532 SIA VEESP,否,否,正常
+turn://test:password@160.16.73.78:3478,160.16.73.78,0.994778,200,无,2,0.283838272095,42,中性,否,是,JP,Tokyo,Tokyo,SAKURA Internet Inc.,AS9370 SAKURA Internet Inc.,否,是,正常
 turn://80.152.153.30:5349,80.152.153.30,0.975697,200,无,2,0.283131599426,4,纯净,是,是,DE,Sagard,Mecklenburg-Vorpommern,Deutsche Telekom AG,AS3320 Deutsche Telekom AG,否,否,正常
 turn://test:test@213.189.56.175:3478,213.189.56.175,1.009236,200,无,2,0.283126831055,5,纯净,是,是,PL,Warsaw,Mazovia,Atman Sp. z o.o.,AS57367 Atman Sp. z o.o.,否,是,正常
 turn://31.149.109.94:3478,31.149.109.94,0.942266,200,无,2,0.282954216003,1,纯净,是,是,NL,Hoofddorp,North Holland,KPN B.V,AS1136 KPN B.V.,否,否,正常
@@ -440,6 +441,7 @@ turn://181.143.222.45:3478,181.143.222.45,1.145854,200,无,2,0.260464668274,2,�
 turn://31.17.121.25:3478,31.17.121.25,1.004423,200,无,2,0.260329246521,6,纯净,是,是,DE,Vilseck,Bavaria,Vodafone Kabel Deutschland,AS3209 Vodafone GmbH,否,否,正常
 turn://133.242.178.120:3478,133.242.178.120,1.069944,200,无,2,0.260322570801,48,中性,否,是,JP,Chiyoda City,Tokyo,SAKURA Internet Inc.,AS7684 SAKURA Internet Inc.,否,否,正常
 turn://91.151.89.143:3478,91.151.89.143,1.052904,200,无,2,0.260110855103,62,风险,否,是,TR,Beyoğlu,Istanbul,Hosting Dunyam Bilisim Teknolojileri Ticaret Limited Sirketi,AS212219 HOSTING DUNYAM,否,是,正常
+turn://test:test@153.120.5.197:3478,153.120.5.197,1.885882,200,无,2,0.260023117065,38,中性,否,是,JP,Ishikari,Hokkaido,SAKURA Internet Inc.,AS7684 SAKURA Internet Inc.,否,是,正常
 turn://83.164.41.249:3478,83.164.41.249,1.045940,200,无,2,0.259844779968,6,纯净,否,是,AT,Traun,Upper Austria,lagis Internet Serviceprovider GmbH,AS12605 LIWEST Kabelmedien GmbH,否,否,正常
 turn://157.22.190.49:3478,157.22.190.49,1.110823,200,无,2,0.259619712830,18,纯净,否,是,RU,Moscow,Moscow,JSC IOT,AS29182 JSC IOT,是,否,正常
 turn://51.254.138.27:3478,51.254.138.27,1.013522,200,无,2,0.259449958801,36,中性,否,是,FR,Roubaix,Hauts-de-France,OVH SAS,AS16276 OVH SAS,否,是,正常
