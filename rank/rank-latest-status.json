@@ -1,5 +1,5 @@
 {
-  "csv_sha256": "34fd2af2b3d1dc41edb02e937321d2cb45307c5869b40777065ea4b379c0d8eb",
+  "csv_sha256": "271927875fb93cc3c9616b606e81cf2ac617d22c6fe9037d2e068a569647f2b0",
   "observations": {
     "0050ca495f90f74a5bd8321b46089307db134f9b8b34747a4bc9ec5d5d09a033": {
       "checked_at": "2026-12-05T02:54:39Z",
@@ -2140,6 +2140,12 @@
     "5782401a2b6f66a35892a4e4cc033f4305f117a863d2d410b9e5b303b991320e": {
       "checked_at": "2026-12-05T02:54:39Z",
       "last_success_at": "2026-12-05T02:54:39Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
+    "57bca56c4c4069d3269acdfe27403e6eeaef354209c7d2e71b97f60bf72d76ff": {
+      "checked_at": "2026-12-05T07:42:57Z",
+      "last_success_at": "2026-12-05T07:42:57Z",
       "source": "inventory",
       "verdict": "正常"
     },
@@ -6584,6 +6590,6 @@
       "verdict": "正常"
     }
   },
-  "updated_at": "2026-12-05T05:40:27Z",
+  "updated_at": "2026-12-05T07:42:57Z",
   "version": 1
 }
