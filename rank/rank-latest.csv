@@ -62,6 +62,7 @@ turn://52.14.159.194:3478,52.14.159.194,0.198685,200,无,2,1.12003803253,46,中�
 turn://157.173.195.72:3478,157.173.195.72,0.264330,200,无,2,1.11818885803,67,风险,否,否,US,St Louis,Missouri,Contabo Inc.,AS40021 Contabo Inc.,否,是,正常
 turn://38.49.209.111:3478,38.49.209.111,0.191261,200,无,2,1.11388111115,43,中性,否,否,CA,Montreal,Quebec,Rica Web Services,AS26832 Rica Web Services,否,是,正常
 turn://198.55.51.20:3478,198.55.51.17,0.156269,200,无,2,1.11298179626,41,中性,否,是,CA,North York,Ontario,Nuday Networks Inc.,AS1100 Nuday Networks Inc.,否,否,正常
+turn://75.83.8.129:3478,75.83.8.129,0.591388,200,无,2,1.10572147369,2,纯净,是,是,US,Los Angeles,California,Charter Communications,AS20001 Charter Communications Inc,否,否,正常
 turn://91.209.228.162:3478,91.209.228.162,0.145565,200,无,2,1.09874057770,34,中性,否,否,US,Los Angeles,California,ReliableSite.Net LLC,AS23470 ReliableSite.Net LLC,否,否,正常
 turn://147.93.133.235:3478,147.93.133.235,0.253596,200,无,2,1.09774684906,29,中性,否,否,US,St Louis,Missouri,Contabo Inc.,AS40021 Contabo Inc.,否,是,正常
 turn://217.77.2.132:3478,217.77.2.132,0.258897,200,无,2,1.08827114105,41,中性,否,否,US,St Louis,Missouri,7Global Ltd,AS40021 Contabo Inc.,否,是,正常
@@ -163,6 +164,7 @@ turn://179.253.245.134:3478,179.253.245.134,0.423967,200,无,2,0.613224029541,29
 turn://209.38.172.216:3478,209.38.172.216,0.416793,200,无,2,0.611389160156,29,中性,否,是,US,Santa Clara,California,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",否,是,正常
 turn://34.46.140.82:3478,34.46.140.82,0.472009,200,无,2,0.607039451599,35,中性,否,是,US,Council Bluffs,Iowa,Google LLC,AS396982 Google LLC,否,是,正常
 turn://test:test123@129.146.139.113:3478,129.146.139.113,0.850696,200,无,2,0.604133605957,44,中性,否,是,US,Phoenix,Arizona,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
+turn://76.113.58.60:3478,76.113.58.60,0.718916,200,无,2,0.603153228760,4,纯净,是,是,US,Los Alamos,New Mexico,"Comcast Cable Communications, LLC","AS7922 Comcast Cable Communications, LLC",否,否,正常
 turn://67.191.166.156:3478,67.191.166.156,0.460297,200,无,2,0.601011276245,6,纯净,是,是,US,Loganville,Georgia,"Comcast Cable Communications, LLC","AS7922 Comcast Cable Communications, LLC",否,否,正常
 turn://34.44.70.245:3478,34.44.70.245,0.484476,200,无,2,0.595604896545,41,中性,否,是,US,Council Bluffs,Iowa,Google LLC,AS396982 Google LLC,否,是,正常
 turn://104.197.151.62:3478,104.197.151.62,0.476228,200,无,2,0.594046592712,35,中性,否,是,US,Council Bluffs,Iowa,Google LLC,AS396982 Google LLC,否,是,正常
@@ -681,6 +683,7 @@ turn://194.87.214.175:3478,194.87.214.175,1.308047,200,无,1,0.204236984253,43,�
 turn://94.41.109.125:3478,94.41.109.122,1.437909,200,无,1,0.203930854797,12,纯净,是,是,RU,Sterlitamak,Bashkortostan Republic,"JSC ""Ufanet""","AS24955 JSC ""Ufanet""",否,否,正常
 turn://170.84.53.143:3478,170.84.53.143,1.355864,200,无,2,0.203767776489,11,纯净,是,是,BR,Rio das Ostras,Rio de Janeiro,Forte Telecom Ltda,AS263009 FORTE TELECOM LTDA.,否,否,正常
 turn://49.212.183.128:3478,49.212.183.128,1.352084,200,无,2,0.203631401062,30,中性,否,是,JP,Osaka,Osaka,SAKURA Internet Inc.,AS9371 SAKURA Internet Inc.,否,否,正常
+turn://107.217.62.11:3478,107.217.62.11,0.364234,200,无,2,0.203441619873,9,纯净,是,是,US,Douglasville,Georgia,"AT&T Enterprises, LLC","AS7018 AT&T Enterprises, LLC",否,否,正常
 turn://178.209.107.122:3478,89.107.207.82,1.302635,200,无,1,0.203318595886,10,纯净,是,是,RU,Ryazan,Ryazan Oblast,JSC Transport Digital Networks,AS29226 JSC Mastertel,否,否,正常
 turn://159.195.29.126:3478,159.195.29.126,1.318052,200,无,2,0.203056335449,70,风险,否,是,DE,Nuremberg,Bavaria,netcup GmbH,AS197540 netcup GmbH,否,是,正常
 turn://81.98.178.183:3478,81.98.178.183,1.298142,200,无,2,0.203016281128,5,纯净,是,是,GB,Slough,England,Virgin Media Limited,AS5089 Virgin Media Limited,否,否,正常
