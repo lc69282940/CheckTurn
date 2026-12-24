@@ -1,5 +1,5 @@
 {
-  "csv_sha256": "0b9927fe8352a417c77892cfcdbb6860e10571b57c72f49058885cbdaab2f5d2",
+  "csv_sha256": "28780ba775c62ba4b5fd549f3d9ccf92722c810c6fe6a6369104a430f42add41",
   "observations": {
     "0050ca495f90f74a5bd8321b46089307db134f9b8b34747a4bc9ec5d5d09a033": {
       "checked_at": "2026-12-23T01:24:31Z",
@@ -172,6 +172,12 @@
     "06efeea89e2d5bf07d7ab025fb55adcb63fcbf2efce767480569a23e7084a986": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
+    "07076731fcf0b27445b2978af71b36ed945e020eaa168d72c07fc561dbd6715e": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
       "source": "inventory",
       "verdict": "正常"
     },
@@ -529,6 +535,12 @@
       "source": "inventory",
       "verdict": "正常"
     },
+    "17e873d5c6ca008f888816d80ff9044c7684ead89747c5582d265217475964f0": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
     "18259c147c6b5830979a31b52e691ad7da4b20f3b64a103b6f54d1a79a709424": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
@@ -733,6 +745,12 @@
       "source": "inventory",
       "verdict": "不通"
     },
+    "1ddd8ca38f5c3238c3c81f730a3f4f84a73205d32d67e21f5177a50647974b7d": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
     "1eb897a860db40db617956dd22c1e376d9dfc46b4ee060b2945ea00a322767be": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
@@ -754,6 +772,12 @@
     "1f646a76a57099d26af66d914a60cf86947a23cbac8bcd79e13c779e0d56e3ce": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
+    "2126fadd68e374a19e8bed369aeaf6d93456bf09f1d8c70f2c7485d22a5853d3": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
       "source": "inventory",
       "verdict": "正常"
     },
@@ -1345,6 +1369,12 @@
       "source": "inventory",
       "verdict": "正常"
     },
+    "35715d5117aaabd05a15e5a72dafacb02a2bd91585b8d483271fab9b98471b55": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
     "3670f2d0f1b85e9cc38cc46ea367f820f3debca3373b75251d4fcd40158abe53": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
@@ -1530,6 +1560,12 @@
       "last_success_at": "2026-12-09T05:46:51Z",
       "source": "inventory",
       "verdict": "缺测"
+    },
+    "3f0e9da453abd628999d1f0ec6910adc9bda4d0462a714c6e89d357743b5e353": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
+      "source": "inventory",
+      "verdict": "正常"
     },
     "3f137fb4185950c45a915dd56a8dc4bd7f0d25c18d39f4e60c2d36416ea6a8c2": {
       "checked_at": "2026-12-23T01:24:31Z",
@@ -2088,12 +2124,6 @@
       "last_success_at": "2026-12-23T01:24:31Z",
       "source": "inventory",
       "verdict": "正常"
-    },
-    "58bda5d874c0237b2a720d12b4442fbbaedad7575551d5037d6cc5fda35bf71e": {
-      "checked_at": "2026-12-23T01:24:31Z",
-      "last_success_at": "2026-12-19T23:52:16Z",
-      "source": "inventory",
-      "verdict": "需要账密"
     },
     "58cde8248c856e15bacafd8392f8ae2144d8a8cac72087dfebab5f08f06e940c": {
       "checked_at": "2026-12-23T01:24:31Z",
@@ -3103,6 +3133,12 @@
       "source": "inventory",
       "verdict": "缺测"
     },
+    "7d5c545688945c964e7fa50407dd7155d023eb68fb42a4255fe4b9ccd3e269eb": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
     "7dac01262142c08ac259549f199518c90243e7d2d072abda9240b9490429ff51": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
@@ -3184,6 +3220,12 @@
     "7ff157e4fdfce3baa323f8caac757ad0a57ac496ecc3fe78814ed747edaa690a": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
+    "800718582fea4f374d0f17fc0fa0873fe38a8df53f354da1a45dfe9b0e4cf591": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
       "source": "inventory",
       "verdict": "正常"
     },
@@ -3913,12 +3955,6 @@
       "source": "inventory",
       "verdict": "正常"
     },
-    "9d25069b6897a3bd994030a2932832eb36f374a39e6d297d3fd58b19d3bab8c1": {
-      "checked_at": "2026-12-23T01:24:31Z",
-      "last_success_at": "2026-12-19T23:52:16Z",
-      "source": "inventory",
-      "verdict": "需要账密"
-    },
     "9d40a24615f04180647eda06fe61807c47a1e71108c2f31afc303afe7969ec2a": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
@@ -3928,6 +3964,12 @@
     "9d4d6943147900e1a51a684ac6406eec19855fa0b1fa48df1af96d08f319c21e": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
+    "9da03a8dd41d588b2dcb042105e2efda6548afd60583a3a76de4c9cbf7e58a32": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
       "source": "inventory",
       "verdict": "正常"
     },
@@ -4363,6 +4405,12 @@
       "source": "inventory",
       "verdict": "正常"
     },
+    "aeca163a7a7cd523930d69de172de8ec4d77f10d16f5e906a0ef08803702d631": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
     "aecd87ee581e48a1cd1dabdeb31fcd70a5efc8476c40888e15924d8bde28901b": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
@@ -4510,6 +4558,12 @@
     "b3fb97e6999a8244b47929211d0e276083f2a172ab2d07107af4010266732f4a": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
+    "b42894cf680fa99da93dad79d58dd1612677bf1f938f659969c9a23af921682a": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
       "source": "inventory",
       "verdict": "正常"
     },
@@ -5149,6 +5203,12 @@
       "source": "inventory",
       "verdict": "正常"
     },
+    "d17c8a866d895f2bc9bdd264f10f1159fffcc61b1c6d049623eaf35b89a19718": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
     "d1845427592dae3c3ab4dd71140dce5cbfedd5ca615b878d1b8423775f0f3571": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-06T02:21:21Z",
@@ -5773,6 +5833,12 @@
       "source": "inventory",
       "verdict": "正常"
     },
+    "e818b70265fd0cbfb93c31a78255b3b59c69c947697c675c8d4b9eb854bc17cc": {
+      "checked_at": "2026-12-24T01:22:32Z",
+      "last_success_at": "2026-12-24T01:22:32Z",
+      "source": "inventory",
+      "verdict": "正常"
+    },
     "e822ad54e810adc38a1083295e9db1db4203a5aedd13c65b2c2bc8f5ecd228cb": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
@@ -5898,12 +5964,6 @@
       "last_success_at": "2026-12-23T01:24:31Z",
       "source": "inventory",
       "verdict": "正常"
-    },
-    "ed167c2c7ca57f540a9295611246dd769c9bb5e6e12ff435396899ada24da827": {
-      "checked_at": "2026-12-23T01:24:31Z",
-      "last_success_at": "2026-12-19T23:52:16Z",
-      "source": "inventory",
-      "verdict": "不通"
     },
     "ed1e92481b1b8324fcd01407a153b8cdec1632cf1071d91469ec73d3f6069699": {
       "checked_at": "2026-12-23T01:24:31Z",
@@ -6199,12 +6259,6 @@
       "source": "inventory",
       "verdict": "缺测"
     },
-    "f77106f5a4852b4d5ca6226b97ae4636d9ed73d879865dfb50fa61a04ed202f5": {
-      "checked_at": "2026-12-23T01:24:31Z",
-      "last_success_at": "2026-12-19T23:52:16Z",
-      "source": "inventory",
-      "verdict": "需要账密"
-    },
     "f79091e9fd030893d43e62e246a1ec41c9302cf3ee0edad0fa275aa68bc7dad7": {
       "checked_at": "2026-12-23T01:24:31Z",
       "last_success_at": "2026-12-23T01:24:31Z",
@@ -6362,6 +6416,6 @@
       "verdict": "正常"
     }
   },
-  "updated_at": "2026-12-23T01:24:31Z",
+  "updated_at": "2026-12-24T01:22:32Z",
   "version": 1
 }

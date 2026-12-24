@@ -18,9 +18,11 @@ turn://164.92.71.194:3478,164.92.71.194,0.185364,200,无,2,1.94957637787,54,中�
 turn://23.137.255.53:3478,23.137.255.53,0.188591,200,无,2,1.93972587585,33,中性,否,是,US,Liberty Lake,Washington,IncogNet LLC,AS40663 IncogNet LLC,是,是,正常
 turn://198.50.202.74:3478,198.50.202.74,0.161138,200,无,2,1.93886661530,33,中性,否,是,CO,Bogotá,Bogota D.C.,OVH SAS,AS16276 OVH SAS,否,是,正常
 turn://163.192.195.246:3478,163.192.195.246,0.208915,200,无,2,1.87312221527,46,中性,否,是,US,Chicago,Illinois,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
+turn://172.179.146.16:3478,172.179.146.16,0.482135,200,无,2,1.85607624054,33,中性,否,否,,,,,,,,正常
 turn://47.149.8.95:3478,47.149.8.95,0.179398,200,无,2,1.84220027924,15,纯净,是,是,US,Pomona,California,Frontier Communications Corporation,AS5650 Verizon Business,否,否,正常
 turn://134.199.208.35:3478,134.199.208.35,0.643764,200,无,2,1.79791259766,42,中性,否,是,US,Santa Clara,California,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",否,是,正常
 turn://20.220.159.142:3478,20.220.159.142,0.170884,200,无,2,1.78847885132,34,中性,否,否,CA,Toronto,Ontario,Microsoft Corporation,AS8075 Microsoft Corporation,否,是,正常
+turn://198.46.235.6:3478,198.46.235.6,0.423072,200,无,2,1.72837829590,60,中性,否,是,US,Dallas,Texas,HostPapa,AS36352 HostPapa,否,是,正常
 turn://52.14.159.194:3478,52.14.159.194,0.241043,200,无,2,1.55524158478,4,纯净,是,是,US,Columbus,Ohio,"Amazon.com, Inc.","AS16509 Amazon.com, Inc.",否,是,正常
 turn://162.35.180.19:3478,162.35.180.19,0.233061,200,无,2,1.52959346771,31,中性,否,是,US,Secaucus,New Jersey,"Interserver, Inc","AS19318 Interserver, Inc",否,是,正常
 turn://198.50.202.71:3478,198.50.202.71,0.193244,200,无,2,1.51796531677,41,中性,否,是,CO,Bogotá,Bogota D.C.,OVH SAS,AS16276 OVH SAS,否,是,正常
@@ -44,10 +46,12 @@ turn://23.152.226.103:3478,23.152.226.103,0.147388,200,无,2,1.31719970703,16,�
 turn://146.235.210.229:3478,146.235.210.229,0.592874,200,无,2,1.29667186737,49,中性,否,是,US,San Jose,California,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
 turn://65.73.242.172:3478,65.73.242.169,0.290266,200,无,2,1.29410362244,10,纯净,是,是,US,Aubrey,Texas,Verizon Business,AS5650 Verizon Business,否,否,正常
 turn://20.245.147.82:3478,20.245.147.82,0.221992,200,无,2,1.27174186707,40,中性,否,是,US,San Francisco,California,Microsoft Corporation,AS8075 Microsoft Corporation,否,是,正常
+turn://104.37.70.40:3478,104.37.70.40,0.447717,200,无,2,1.26538372040,3,纯净,是,是,US,West Frankfort,Illinois,"4 SIWI, LLC","AS36019 4 SIWI, LLC",否,否,正常
 turn://18.252.251.20:3478,18.254.123.255,0.326052,200,无,2,1.23158931732,31,中性,否,是,US,Columbus,Ohio,Amazon Data Services Ireland Ltd,AS8987 Amazon Technologies Inc.,否,是,正常
 turn://129.80.131.238:3478,129.80.131.238,0.286175,200,无,2,1.23038482666,30,中性,否,是,US,Ashburn,Virginia,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
 turn://45.33.67.9:3478,45.33.67.9,0.358089,200,无,2,1.22695350647,29,中性,否,是,US,Cedar Knolls,New Jersey,"Akamai Technologies, Inc.",AS63949 Akamai Connected Cloud,否,是,正常
 turn://104.237.153.178:3478,104.237.153.178,0.554071,200,无,2,1.21356964111,52,中性,否,是,US,Fremont,California,"Akamai Technologies, Inc.",AS63949 Akamai Connected Cloud,否,是,正常
+turn://20.29.140.207:3478,20.29.140.207,0.580331,200,无,2,1.19018173218,30,中性,否,是,US,Quincy,Washington,Microsoft Corporation,AS8075 Microsoft Corporation,否,是,正常
 turn://132.145.137.218:3478,132.145.137.218,0.250808,200,无,2,1.18540954590,44,中性,否,是,US,Ashburn,Virginia,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
 turn://108.41.191.93:3478,108.41.191.93,0.205024,200,无,2,1.16075801849,7,纯净,是,是,US,Mount Kisco,New York,Verizon Communications,AS701 Verizon Business,否,否,正常
 turn://45.79.151.131:3478,45.79.151.131,0.313659,200,无,2,1.11109638214,41,中性,否,是,US,Cedar Knolls,New Jersey,"Akamai Technologies, Inc.",AS63949 Akamai Connected Cloud,否,是,正常
@@ -62,6 +66,7 @@ turn://74.64.37.150:3478,74.64.37.150,0.267387,200,无,2,0.979436874390,9,纯净
 turn://test:test123@67.36.60.30:3478,67.36.60.30,0.354355,200,无,2,0.942496299744,5,纯净,是,是,US,Redding,California,"AT&T Enterprises, LLC","AS7018 AT&T Enterprises, LLC",否,否,正常
 turn://161.35.51.107:3478,161.35.51.107,0.418539,200,无,2,0.930500984192,67,风险,否,是,US,North Bergen,New Jersey,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",否,是,正常
 turn://152.53.82.246:3478,152.53.82.246,0.296674,200,无,2,0.919709205627,65,风险,否,否,US,Manassas,Virginia,netcup GmbH,AS214996 netcup GmbH,否,否,正常
+turn://34.196.225.2:3478,34.196.225.2,0.376453,200,无,2,0.906704902649,49,中性,否,是,US,Ashburn,Virginia,"Amazon.com, Inc.","AS14618 Amazon.com, Inc.",否,是,正常
 turn://139.177.206.54:3478,139.177.206.54,0.357997,200,无,2,0.893694877625,29,中性,否,是,US,Atlanta,Georgia,"Akamai Technologies, Inc.",AS63949 Akamai Connected Cloud,否,是,正常
 turn://34.168.252.217:3478,34.168.252.217,0.364992,200,无,2,0.886045455933,32,中性,否,是,US,The Dalles,Oregon,Google LLC,AS396982 Google LLC,否,是,正常
 turn://198.23.193.141:3478,198.23.193.141,0.345145,200,无,2,0.884659767151,63,风险,否,是,US,Buffalo,New York,HostPapa,AS36352 HostPapa,否,是,正常
@@ -115,6 +120,7 @@ turn://96.245.74.202:3478,96.245.74.202,0.433023,200,无,2,0.679075241089,1,纯�
 turn://209.74.85.24:3478,209.74.85.24,0.441341,200,无,2,0.677680015564,39,中性,否,是,US,Phoenix,Arizona,"Namecheap, Inc.","AS22612 Namecheap, Inc.",否,否,正常
 turn://140.84.162.216:3478,140.84.162.216,0.751684,200,无,2,0.673117637634,46,中性,否,否,MX,Querétaro,Querétaro,Oracle Corporation,AS31898 Oracle Corporation,否,是,正常
 turn://192.3.55.104:3478,192.3.55.104,0.331537,200,无,2,0.667269706726,30,中性,否,是,US,Dallas,Texas,HostPapa,AS36352 HostPapa,否,是,正常
+turn://34.27.175.86:3478,34.27.175.86,0.866711,200,无,2,0.664764404297,36,中性,否,是,US,Council Bluffs,Iowa,Google LLC,AS396982 Google LLC,否,是,正常
 turn://76.113.58.60:3478,76.113.58.60,0.856395,200,无,2,0.662427902222,4,纯净,是,是,US,Los Alamos,New Mexico,"Comcast Cable Communications, LLC","AS7922 Comcast Cable Communications, LLC",否,否,正常
 turn://74.208.72.195:3478,74.208.72.195,0.247788,200,无,2,0.657670021057,11,纯净,是,是,US,Kansas City,Missouri,IONOS SE,AS8560 IONOS SE,否,是,正常
 turn://45.12.52.94:3478,45.12.52.94,0.416668,200,无,2,0.656834602356,43,中性,否,是,US,Los Angeles,California,GWY IT PTY LTD,AS199959 GWY IT PTY LTD,否,是,正常
@@ -147,10 +153,12 @@ turn://16.59.31.200:3478,16.59.31.200,0.509817,200,无,2,0.527395248413,6,纯净
 turn://70.36.125.19:3478,70.36.125.19,0.811412,200,无,2,0.525517463684,67,风险,否,是,US,Los Angeles,California,Perfect International,"AS22439 Perfect International, Inc",否,是,正常
 turn://47.248.190.180:3478,47.248.190.180,0.541194,200,无,2,0.524500846863,3,纯净,是,是,US,Avon,Indiana,Charter Communications LLC,"AS33363 Charter Communications, Inc",否,否,正常
 turn://34.94.104.108:3478,34.94.104.108,0.532359,200,无,2,0.519997596741,31,中性,否,是,US,Los Angeles,California,Google LLC,AS396982 Google LLC,否,是,正常
+turn://5.161.107.246:3478,5.161.107.246,0.523948,200,无,2,0.519670486450,36,中性,否,否,US,Ashburn,Virginia,Hetzner Online GmbH,AS213230 Hetzner Online GmbH,否,是,正常
 turn://34.16.144.188:3478,34.16.144.188,0.541923,200,无,2,0.508411407471,24,纯净,否,是,US,Las Vegas,Nevada,Google LLC,AS396982 Google LLC,否,是,正常
 turn://179.253.245.134:3478,179.253.245.134,0.944292,200,无,2,0.507587432861,29,中性,否,是,US,Los Angeles,California,NetCrew,AS906 DMIT Cloud Services,否,是,正常
 turn://45.79.91.235:3478,45.79.91.235,0.624802,200,无,2,0.503702163696,39,中性,否,是,US,Fremont,California,"Akamai Technologies, Inc.",AS63949 Akamai Connected Cloud,否,是,正常
 turn://99.12.242.101:3478,99.12.242.101,0.568643,200,无,2,0.497403144836,6,纯净,是,是,US,West Palm Beach,Florida,"AT&T Enterprises, LLC","AS7018 AT&T Enterprises, LLC",否,否,正常
+turn://170.205.37.61:3478,170.205.37.61,0.681013,200,无,2,0.497363090515,42,中性,否,是,US,New York,New York,HostHatch,"AS63473 HostHatch, LLC",否,是,正常
 turn://5.161.239.143:3478,5.161.239.143,0.574110,200,无,2,0.493676185608,88,风险,否,否,US,Ashburn,Virginia,Hetzner Online GmbH,AS213230 Hetzner Online GmbH,是,是,正常
 turn://47.199.57.14:3478,47.199.57.14,0.545818,200,无,2,0.493115425110,5,纯净,是,是,US,New Port Richey,Florida,Frontier Communications Solutions,AS5650 Verizon Business,否,否,正常
 turn://104.224.188.233:3478,104.224.188.233,0.495373,200,无,2,0.492788314819,44,中性,否,否,US,Los Angeles,California,IT7 Networks Inc,AS25820 IT7 Networks Inc,是,是,正常
@@ -167,6 +175,7 @@ turn://100.26.233.14:3478,100.26.233.14,0.605785,200,无,2,0.480321884155,47,中
 turn://172.179.90.244:3478,172.179.90.244,0.880137,200,无,2,0.479827880859,34,中性,否,否,US,Quincy,Washington,Microsoft,AS8075 Microsoft Corporation,否,是,正常
 turn://40.160.62.128:3478,40.160.62.128,0.569624,200,无,2,0.478546142578,45,中性,否,是,US,Reston,Virginia,OVH SAS,AS16276 OVH SAS,否,是,正常
 turn://137.116.36.51:3478,137.116.36.51,0.886149,200,无,2,0.476301193237,32,中性,否,是,US,Boydton,Virginia,Microsoft Corporation,AS8075 Microsoft Corporation,否,是,正常
+turn://66.228.47.152:3478,66.228.47.152,0.638579,200,无,2,0.473382949829,61,风险,否,是,US,Cedar Knolls,New Jersey,"Akamai Technologies, Inc.",AS63949 Akamai Connected Cloud,否,是,正常
 turn://144.126.210.229:3478,144.126.210.229,0.625758,200,无,2,0.471879005432,43,中性,否,是,US,Santa Clara,California,"DigitalOcean, LLC","AS14061 DigitalOcean, LLC",否,是,正常
 turn://test:test123@68.3.89.128:3479,68.3.89.128,0.653536,200,无,2,0.470526695251,4,纯净,是,是,US,Phoenix,Arizona,Cox Communications Inc.,"AS22773 Cox Communications, LLC",否,否,正常
 turn://131.148.201.37:3478,131.148.201.37,0.569155,200,无,2,0.470209121704,1,纯净,是,是,US,Bessemer,Alabama,Charter Communications LLC,"AS33363 Charter Communications, Inc",否,否,正常
@@ -204,6 +213,7 @@ turn://45.42.215.26:3478,45.42.215.26,0.565291,200,无,2,0.406368255615,28,中�
 turn://146.103.97.248:3478,146.103.97.248,0.861493,200,无,2,0.405876159668,73,风险,否,否,NL,Amsterdam,North Holland,Servers Tech Fzco,AS216071 SERVERS TECH FZCO,否,是,正常
 turn://194.164.29.86:3478,194.164.29.86,1.073154,200,无,2,0.403615951538,27,中性,否,否,GB,London,England,IONOS SE,AS8560 IONOS SE,否,是,正常
 turn://147.45.179.86:3478,147.45.179.86,1.117200,200,无,2,0.402298927307,66,风险,否,否,GB,Birmingham,England,Global Connectivity Solutions LLP,AS215540 GLOBAL CONNECTIVITY SOLUTIONS LLP,否,否,正常
+turn://142.93.52.144:3478,142.93.52.144,0.761773,200,无,2,0.401413917542,62,风险,否,是,,,,,,,,正常
 turn://24.213.7.100:5349,24.213.7.98,0.743075,200,无,2,0.396814346313,9,纯净,是,是,US,Negaunee,Michigan,Charter Communications,AS20115 Charter Communications LLC,否,否,正常
 turn://67.191.166.156:3478,67.191.166.156,0.685027,200,无,2,0.396334648132,6,纯净,是,是,US,Loganville,Georgia,"Comcast Cable Communications, LLC","AS7922 Comcast Cable Communications, LLC",否,否,正常
 turn://51.68.213.187:3478,51.68.213.187,0.683779,200,无,2,0.396168708801,66,风险,否,是,GB,Erith,England,OVH SAS,AS16276 OVH SAS,否,是,正常
@@ -266,6 +276,7 @@ turn://138.124.36.194:3478,138.124.36.194,0.754526,200,无,2,0.334534645081,65,�
 turn://46.225.223.140:3478,46.225.223.140,0.809282,200,无,2,0.334182739258,32,中性,否,是,DE,Nuremberg,Bavaria,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://68.205.216.112:3478,68.205.216.112,0.818018,200,无,2,0.333959579468,8,纯净,是,是,US,Oviedo,Florida,Charter Communications,"AS33363 Charter Communications, Inc",否,否,正常
 turn://78.47.22.85:3478,78.47.22.85,0.843859,200,无,2,0.329725265503,42,中性,否,是,DE,Nuremberg,Bavaria,Hetzner,AS24940 Hetzner Online GmbH,否,是,正常
+turn://18.27.78.15:3478,18.27.78.15,0.757719,200,无,2,0.329371452332,26,中性,否,是,US,Cambridge,Massachusetts,Massachusetts Institute of Technology,AS3 Massachusetts Institute of Technology,否,否,正常
 turn://45.129.182.202:3478,45.129.182.202,0.766387,200,无,2,0.328940391541,45,中性,否,是,DE,Nuremberg,Bavaria,netcup GmbH,AS197540 netcup GmbH,否,是,正常
 turn://85.190.102.231:3478,85.190.102.231,0.838041,200,无,2,0.326688766479,54,中性,否,是,DE,Leipzig,Saxony,dogado GmbH,AS8648 dogado GmbH,否,是,正常
 turn://15.160.145.153:3478,15.160.145.153,0.867843,200,无,2,0.326676368713,27,中性,是,否,IT,Milan,Lombardy,"Amazon.com, Inc.","AS16509 Amazon.com, Inc.",否,是,正常
@@ -377,6 +388,7 @@ turn://91.99.131.189:3478,91.99.131.189,1.055642,200,无,2,0.270457267761,58,中
 turn://82.119.91.189:3478,82.119.91.189,0.961312,200,无,2,0.269972801208,12,纯净,否,是,BG,Sofia,Sofia-Capital,Petascale Supercomputer Consortium - Bulgaria - Dzzd,AS49704 PETASCALE SUPERCOMPUTER CONSORTIUM - BULGARIA - DZZD,否,否,正常
 turn://124.219.175.139:3478,124.219.175.139,0.967887,200,无,2,0.269948959351,5,纯净,否,是,JP,Tokyo,Tokyo,Sony Network Communications Inc.,AS2527 Sony Network Communications Inc.,否,否,正常
 turn://167.235.100.214:3478,167.235.100.214,1.493293,200,无,2,0.268980026245,32,中性,否,是,DE,Falkenstein,Saxony,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
+turn://89.117.63.176:3478,89.117.63.176,1.393960,200,无,2,0.268943786621,39,中性,否,否,FR,Lauterbourg,Grand Est,Contabo GmbH,AS51167 Contabo GmbH,否,是,正常
 turn://2.28.224.58:3478,2.28.224.58,1.091341,200,无,2,0.268900871277,44,中性,否,是,DE,Nuremberg,Bavaria,Hetzner Online GmbH,AS24940 Hetzner Online GmbH,否,是,正常
 turn://152.228.189.155:3478,152.228.189.155,0.955400,200,无,2,0.268718719482,8,纯净,否,是,FR,Paris,Île-de-France,OVH SAS,AS16276 OVH SAS,否,是,正常
 turn://193.32.148.230:3478,193.32.148.230,0.958480,200,无,2,0.268448829651,63,风险,否,否,JP,Tokyo,Tokyo,xTom Japan Corporation,AS3258 xTom Japan Corporation,否,是,正常
@@ -955,6 +967,7 @@ turn://186.216.54.13:3478,186.216.54.13,2.181886,200,无,1,0.0924472808838,4,纯
 turn://61.74.68.17:3478,61.74.68.17,2.464791,200,无,2,0.0845918655396,8,纯净,否,是,KR,Seongnam-si,Gyeonggi-do,Korea Telecom,AS4766 Korea Telecom,否,否,正常
 turn://112.175.27.113:3478,61.74.68.4,1.862570,200,无,2,0.0845546722412,9,纯净,是,是,KR,Seongnam-si,Gyeonggi-do,Korea Telecom,AS4766 Korea Telecom,否,否,正常
 turn://107.212.243.197:3478,107.212.243.197,0.543244,200,无,2,0.0844144821167,6,纯净,否,是,US,Lancaster,Ohio,"AT&T Enterprises, LLC","AS7018 AT&T Enterprises, LLC",否,否,正常
+turn://185.172.129.238:3478,185.172.129.238,0.783429,200,无,2,0.0836477279663,48,中性,否,否,US,New York,New York,First Server Limited,"AS204154 FIRST SERVER, SOCIEDAD LIMITADA",否,是,正常
 turn://61.74.68.16:3478,61.74.68.17,2.299450,200,无,2,0.0836458206177,8,纯净,否,是,KR,Seongnam-si,Gyeonggi-do,Korea Telecom,AS4766 Korea Telecom,否,否,正常
 turn://218.208.86.13:3478,218.208.86.13,2.608925,200,无,1,0.0659885406494,9,纯净,是,是,MY,Shah Alam,Selangor,TM TECHNOLOGY SERVICES SDN BHD,AS4788 TM TECHNOLOGY SERVICES SDN. BHD.,否,否,正常
 turn://211.226.29.70:3478,211.226.29.70,2.718234,200,无,1,0.0620698928833,5,纯净,否,是,KR,Seoul,Seoul,Korea Telecom,AS4766 Korea Telecom,否,否,正常
